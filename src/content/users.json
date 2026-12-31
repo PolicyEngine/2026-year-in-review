@@ -4,7 +4,7 @@
   "citers.csv": "f5b31991022750bd6ae62c2af6bc72179f871c98d6a1b3c2892a0a99ea7ace7b"
  },
  "us": {
-  "users": 67,
+  "users": 66,
   "citers": 18,
   "checked": 29,
   "groups": {
@@ -205,13 +205,6 @@
      "publisher": "GitHub repository OpenSourceEcon/NC-TaxTriggers",
      "date": "May 8, 2026",
      "url": "https://github.com/OpenSourceEcon/NC-TaxTriggers/blob/b022a4878808de1b041eda71c8fb09262a14df45/NC_TaxTriggers.ipynb"
-    },
-    {
-     "name": "Sane Wu",
-     "did": "Used PolicyEngine US's state income tax rules to estimate tax rates on entry-level wages for a paper on how the timing of visa fees affects international graduates.",
-     "publisher": "GitHub repository sane-wu-berkeley/opt-talent-research",
-     "date": "December 11, 2026",
-     "url": "https://github.com/sane-wu-berkeley/opt-talent-research/blob/7bd921e0a76c7d2e6d36e6cae71e92f563dd0415/paper/main.pdf"
     },
     {
      "name": "Shirshak Jung Thapa",

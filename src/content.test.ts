@@ -51,7 +51,7 @@ it('draws the four programs with the counts the state page gives', () => {
 
 it('keeps the settled counts', () => {
   const n = (c: 'us' | 'uk') => [users[c].users, users[c].checked, users[c].citers];
-  expect([n('us'), n('uk')]).toEqual([[67, 29, 18], [16, 6, 23]]);
+  expect([n('us'), n('uk')]).toEqual([[66, 29, 18], [16, 6, 23]]);
 });
 
 it('gives each of the 51 places a sentence and five rows that add up to the counts', () => {
