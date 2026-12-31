@@ -1,0 +1,1890 @@
+{
+ "draft": false,
+ "us": {
+  "title": "PolicyEngine in 2026: what it now calculates in your state",
+  "description": "Cash assistance, child care subsidies and unemployment benefits in every state: choose yours to see what PolicyEngine calculates there.",
+  "html": "<main>\n<header class=\"w\"><h1>PolicyEngine now calculates cash assistance, child care subsidies and unemployment benefits in every state</h1>\n<p class=\"dek\">PolicyEngine is a nonprofit’s free, open-source software that calculates taxes and benefits. At the end of 2025, it calculated cash assistance in 25 states and DC, child care subsidies in seven states and DC, and unemployment benefits in none. It covers the main rules of each program, not every rule. You can calculate cash assistance in your browser, and all three with our Python package.</p>\n<p class=\"act top\"><a class=\"btn\" href=\"https://policyengine.org/us/tanf-calculator\">Calculate cash assistance</a><a href=\"https://policyengine.org/us/python\">Get started in Python</a></p></header>\n<section class=\"w\" aria-labelledby=\"q\"><div class=\"ask\">\n<h2 id=\"q\">What it calculates in your state</h2>\n<div class=\"pick\"><label for=\"place\">Choose a state</label><select id=\"place\" autocomplete=\"off\"><option value=\"\">All states</option><option value=\"AL\">Alabama</option><option value=\"AK\">Alaska</option><option value=\"AZ\">Arizona</option><option value=\"AR\">Arkansas</option><option value=\"CA\">California</option><option value=\"CO\">Colorado</option><option value=\"CT\">Connecticut</option><option value=\"DE\">Delaware</option><option value=\"DC\">District of Columbia</option><option value=\"FL\">Florida</option><option value=\"GA\">Georgia</option><option value=\"HI\">Hawaii</option><option value=\"ID\">Idaho</option><option value=\"IL\">Illinois</option><option value=\"IN\">Indiana</option><option value=\"IA\">Iowa</option><option value=\"KS\">Kansas</option><option value=\"KY\">Kentucky</option><option value=\"LA\">Louisiana</option><option value=\"ME\">Maine</option><option value=\"MD\">Maryland</option><option value=\"MA\">Massachusetts</option><option value=\"MI\">Michigan</option><option value=\"MN\">Minnesota</option><option value=\"MS\">Mississippi</option><option value=\"MO\">Missouri</option><option value=\"MT\">Montana</option><option value=\"NE\">Nebraska</option><option value=\"NV\">Nevada</option><option value=\"NH\">New Hampshire</option><option value=\"NJ\">New Jersey</option><option value=\"NM\">New Mexico</option><option value=\"NY\">New York</option><option value=\"NC\">North Carolina</option><option value=\"ND\">North Dakota</option><option value=\"OH\">Ohio</option><option value=\"OK\">Oklahoma</option><option value=\"OR\">Oregon</option><option value=\"PA\">Pennsylvania</option><option value=\"RI\">Rhode Island</option><option value=\"SC\">South Carolina</option><option value=\"SD\">South Dakota</option><option value=\"TN\">Tennessee</option><option value=\"TX\">Texas</option><option value=\"UT\">Utah</option><option value=\"VT\">Vermont</option><option value=\"VA\">Virginia</option><option value=\"WA\">Washington</option><option value=\"WV\">West Virginia</option><option value=\"WI\">Wisconsin</option><option value=\"WY\">Wyoming</option></select></div>\n<p class=\"say\" id=\"say\" aria-live=\"polite\"><span>PolicyEngine calculates all five of these programs in every state that has them.</span> <small>Six states have no supplement to SSI on the Social Security Administration’s list: Arizona, Arkansas, Mississippi, North Dakota, Tennessee and West Virginia.</small></p>\n<ul class=\"rows\" role=\"list\"><li><div><h3>Cash assistance</h3><p>Temporary Assistance for Needy Families (TANF). Built around parents raising their own children. Many states have other rules for grandparents and other relatives, and for new applicants with wages, that we don’t cover yet. In DC and Montana, our Python package mostly covers parents who already work enough hours or are exempt from work rules. Our web calculator doesn’t ask about hours.</p></div><div><div id=\"bar0\" class=\"pair\"><p><b>26</b> <span>at the end of 2025</span></p><p><b>51</b> <span>now, all 50 states and DC</span></p></div><div id=\"one0\" hidden><p class=\"where\"></p><p class=\"note\"></p></div></div></li><li><div><h3>Child care subsidies</h3><p>Child Care and Development Fund (CCDF) programs. With our Python package, you enter what the family pays and, in most states, the hours or days of care. Some rules are left out, including in New York, North Dakota and South Dakota.</p></div><div><div id=\"bar1\" class=\"pair\"><p><b>8</b> <span>at the end of 2025</span></p><p><b>51</b> <span>now, all 50 states and DC</span></p></div><div id=\"one1\" hidden><p class=\"where\"></p><p class=\"note\"></p></div></div></li><li><div><h3>Unemployment benefits</h3><p>Regular state benefits, not extensions. You enter past wages, weeks out of work and, in some states, how long you worked. Our household data don’t include wages by quarter, so this works for one household at a time, not for a whole state.</p></div><div><div id=\"bar2\" class=\"pair\"><p><b>0</b> <span>at the end of 2025</span></p><p><b>51</b> <span>now, all 50 states and DC</span></p></div><div id=\"one2\" hidden><p class=\"where\"></p><p class=\"note\"></p></div></div></li><li><div><h3>Help with energy bills</h3><p>Regular benefits from the Low Income Home Energy Assistance Program (LIHEAP). These counts leave out crisis payments. Most states have smaller rules that we leave out, such as some kinds of income. Where a state hasn’t published its newest amounts, we use older ones or an estimate.</p></div><div><div id=\"bar3\" class=\"pair\"><p><b>4</b> <span>at the end of 2025</span></p><p><b>51</b> <span>now, all 50 states and DC</span></p></div><div id=\"one3\" hidden><p class=\"where\"></p><p class=\"note\"></p></div></div></li><li><div><h3>State supplements to SSI</h3><p>State payments on top of federal Supplemental Security Income (SSI), for people with low incomes who are 65 or older, blind or disabled. Some states pay them only to people in nursing homes or other care. In some states we leave out smaller payments or rules.</p></div><div><div id=\"bar4\" class=\"pair\"><p><b>4</b> <span>at the end of 2025</span></p><p><b>45</b> <span>now, DC and every state that has one</span></p></div><div id=\"one4\" hidden><p class=\"where\"></p><p class=\"note\"></p></div></div></li></ul>\n<div class=\"act\"><button type=\"button\" class=\"copy\" id=\"copy\">Copy a summary with a link</button><span id=\"said\" role=\"status\"></span></div>\n<details><summary>See every state in one table</summary><p class=\"sub\">The month in 2026 when we added each program, or 2025 if our model had it by the end of that year.</p><div class=\"scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Every state in one table\"><table class=\"wide\"><thead><tr><th scope=\"col\">State</th><th scope=\"col\">Cash assistance</th><th scope=\"col\">Child care</th><th scope=\"col\">Unemployment</th><th scope=\"col\">Energy bills</th><th scope=\"col\">SSI supplement</th></tr></thead><tbody><tr><th scope=\"row\">Alabama</th><td>Feb</td><td>Jun</td><td>Aug</td><td>Oct</td><td>Mar</td></tr><tr><th scope=\"row\">Alaska</th><td>Jan</td><td>May</td><td>Dec</td><td>Oct</td><td>Mar</td></tr><tr><th scope=\"row\">Arizona</th><td>Feb</td><td>Jun</td><td>Dec</td><td>Oct</td><td>None listed</td></tr><tr><th scope=\"row\">Arkansas</th><td>2025</td><td>May</td><td>Dec</td><td>Oct</td><td>None listed</td></tr><tr><th scope=\"row\">California</th><td>2025</td><td>2025</td><td>Dec</td><td>Nov</td><td>2025</td></tr><tr><th scope=\"row\">Colorado</th><td>2025</td><td>2025</td><td>Dec</td><td>Nov</td><td>2025</td></tr><tr><th scope=\"row\">Connecticut</th><td>Jan</td><td>Apr</td><td>Dec</td><td>Nov</td><td>Apr</td></tr><tr><th scope=\"row\">Delaware</th><td>Jan</td><td>Apr</td><td>Dec</td><td>Nov</td><td>Mar</td></tr><tr><th scope=\"row\">District of Columbia</th><td>2025</td><td>2025</td><td>Dec</td><td>2025</td><td>Apr</td></tr><tr><th scope=\"row\">Florida</th><td>Jan</td><td>Jun</td><td>Dec</td><td>Oct</td><td>Apr</td></tr><tr><th scope=\"row\">Georgia</th><td>2025</td><td>Jun</td><td>Dec</td><td>Oct</td><td>Apr</td></tr><tr><th scope=\"row\">Hawaii</th><td>Jan</td><td>Jun</td><td>Dec</td><td>Nov</td><td>Apr</td></tr><tr><th scope=\"row\">Idaho</th><td>2025</td><td>Jun</td><td>Dec</td><td>Nov</td><td>Apr</td></tr><tr><th scope=\"row\">Illinois</th><td>2025</td><td>Aug</td><td>Dec</td><td>2025</td><td>2025</td></tr><tr><th scope=\"row\">Indiana</th><td>2025</td><td>Jun</td><td>Dec</td><td>Oct</td><td>Apr</td></tr><tr><th scope=\"row\">Iowa</th><td>Feb</td><td>Jun</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Kansas</th><td>2025</td><td>Jun</td><td>Dec</td><td>Oct</td><td>Apr</td></tr><tr><th scope=\"row\">Kentucky</th><td>2025</td><td>Jun</td><td>Dec</td><td>Oct</td><td>Apr</td></tr><tr><th scope=\"row\">Louisiana</th><td>Jan</td><td>Jun</td><td>Dec</td><td>Oct</td><td>Apr</td></tr><tr><th scope=\"row\">Maine</th><td>Jan</td><td>Mar</td><td>Dec</td><td>Oct</td><td>Apr</td></tr><tr><th scope=\"row\">Maryland</th><td>Feb</td><td>Jun</td><td>Dec</td><td>Oct</td><td>May</td></tr><tr><th scope=\"row\">Massachusetts</th><td>2025</td><td>2025</td><td>Dec</td><td>2025</td><td>2025</td></tr><tr><th scope=\"row\">Michigan</th><td>2025</td><td>Jun</td><td>Dec</td><td>2025</td><td>Apr</td></tr><tr><th scope=\"row\">Minnesota</th><td>2025</td><td>Jun</td><td>Dec</td><td>Oct</td><td>Jun</td></tr><tr><th scope=\"row\">Mississippi</th><td>2025</td><td>Jun</td><td>Dec</td><td>Oct</td><td>None listed</td></tr><tr><th scope=\"row\">Missouri</th><td>2025</td><td>Jun</td><td>Dec</td><td>Oct</td><td>May</td></tr><tr><th scope=\"row\">Montana</th><td>Feb</td><td>Jul</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Nebraska</th><td>2025</td><td>2025</td><td>Dec</td><td>Oct</td><td>Jun</td></tr><tr><th scope=\"row\">Nevada</th><td>Jan</td><td>Jul</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">New Hampshire</th><td>Jan</td><td>Mar</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">New Jersey</th><td>Jan</td><td>Apr</td><td>May</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">New Mexico</th><td>Jan</td><td>Jul</td><td>Dec</td><td>Oct</td><td>Apr</td></tr><tr><th scope=\"row\">New York</th><td>2025</td><td>2025</td><td>Aug</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">North Carolina</th><td>2025</td><td>2025</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">North Dakota</th><td>Jan</td><td>Jul</td><td>Dec</td><td>Oct</td><td>None listed</td></tr><tr><th scope=\"row\">Ohio</th><td>2025</td><td>Jul</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Oklahoma</th><td>2025</td><td>Jul</td><td>Aug</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Oregon</th><td>2025</td><td>Aug</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Pennsylvania</th><td>2025</td><td>Apr</td><td>Apr</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Rhode Island</th><td>Jan</td><td>Mar</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">South Carolina</th><td>Feb</td><td>Apr</td><td>Dec</td><td>Nov</td><td>Apr</td></tr><tr><th scope=\"row\">South Dakota</th><td>Jan</td><td>Jul</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Tennessee</th><td>Jan</td><td>Aug</td><td>Dec</td><td>Oct</td><td>None listed</td></tr><tr><th scope=\"row\">Texas</th><td>2025</td><td>2025</td><td>Dec</td><td>Apr</td><td>Apr</td></tr><tr><th scope=\"row\">Utah</th><td>2025</td><td>Aug</td><td>Aug</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Vermont</th><td>Feb</td><td>Apr</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Virginia</th><td>Jan</td><td>Apr</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Washington</th><td>2025</td><td>May</td><td>Dec</td><td>Oct</td><td>May</td></tr><tr><th scope=\"row\">West Virginia</th><td>Jan</td><td>Jun</td><td>Dec</td><td>Nov</td><td>None listed</td></tr><tr><th scope=\"row\">Wisconsin</th><td>2025</td><td>Aug</td><td>Dec</td><td>Oct</td><td>Oct</td></tr><tr><th scope=\"row\">Wyoming</th><td>Jan</td><td>Aug</td><td>Dec</td><td>Oct</td><td>Oct</td></tr></tbody></table></div></details>\n</div></section>\n<section class=\"w sec\" aria-labelledby=\"before\"><h2 id=\"before\">Before you use a result</h2><dl>\n<dt>We don’t cover every rule</dt><dd>Each program above leaves out some rules, and we name only some of them.</dd>\n<dt>“Added” means added to our model</dt><dd>The state may have run the program for years.</dd>\n<dt>A calculation isn’t a decision</dt><dd>The agency that runs the program decides who qualifies and how much they get.</dd></dl></section>\n<footer class=\"w\"><div class=\"foot\"><p><a href=\"https://policyengine.org/us/2026-year-in-review/who\">See who used or cited PolicyEngine in 2026</a>, in the public work we found and checked. See also <a href=\"https://policyengine.org/uk/2026-year-in-review\">what’s new in the UK model</a>.</p>\n<p><a href=\"https://policyengine.org/us/2026-year-in-review\">Read the story of our 2026</a>.</p>\n<p>December 31, 2026. Counts checked against version 2.230.2 of our US model, policyengine-us.</p></div></footer>\n</main>",
+  "data": {
+   "kind": "us",
+   "copyAll": "PolicyEngine now calculates cash assistance, child care subsidies and unemployment benefits in all 50 states and DC.",
+   "rows": [
+    "tanf",
+    "care",
+    "ui",
+    "heat",
+    "ssi"
+   ],
+   "places": {
+    "AL": {
+     "say": [
+      "In Alabama, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in February 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in March 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "AK": {
+     "say": [
+      "In Alaska, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in May 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in March 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "AZ": {
+     "say": [
+      "In Arizona, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits and help with energy bills.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in February 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "No supplement listed",
+       "Arizona has no supplement on the Social Security Administration’s list."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "AR": {
+     "say": [
+      "In Arkansas, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits and help with energy bills.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in May 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "No supplement listed",
+       "Arkansas has no supplement on the Social Security Administration’s list."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "CA": {
+     "say": [
+      "In California, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated cash assistance, child care subsidies and the state’s supplement to SSI there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in November 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "CO": {
+     "say": [
+      "In Colorado, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated cash assistance, child care subsidies and the state’s supplement to SSI there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in November 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "CT": {
+     "say": [
+      "In Connecticut, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in November 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "DE": {
+     "say": [
+      "In Delaware, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in November 2026",
+       ""
+      ],
+      [
+       "Added in March 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "DC": {
+     "say": [
+      "In the District of Columbia, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the District’s supplement to SSI.",
+      "Of these, it calculated cash assistance, child care subsidies and help with energy bills there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "FL": {
+     "say": [
+      "In Florida, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "GA": {
+     "say": [
+      "In Georgia, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "HI": {
+     "say": [
+      "In Hawaii, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in November 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "ID": {
+     "say": [
+      "In Idaho, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in November 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "IL": {
+     "say": [
+      "In Illinois, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated cash assistance, help with energy bills and the state’s supplement to SSI there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "IN": {
+     "say": [
+      "In Indiana, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "IA": {
+     "say": [
+      "In Iowa, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in February 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "KS": {
+     "say": [
+      "In Kansas, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "KY": {
+     "say": [
+      "In Kentucky, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "LA": {
+     "say": [
+      "In Louisiana, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "ME": {
+     "say": [
+      "In Maine, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in March 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "MD": {
+     "say": [
+      "In Maryland, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in February 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in May 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "MA": {
+     "say": [
+      "In Massachusetts, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated cash assistance, child care subsidies, help with energy bills and the state’s supplement to SSI there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "MI": {
+     "say": [
+      "In Michigan, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance and help with energy bills there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       "Paid as a tax credit, the Home Heating Credit."
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "MN": {
+     "say": [
+      "In Minnesota, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "MS": {
+     "say": [
+      "In Mississippi, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits and help with energy bills.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "No supplement listed",
+       "Mississippi has no supplement on the Social Security Administration’s list."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "MO": {
+     "say": [
+      "In Missouri, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in May 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "MT": {
+     "say": [
+      "In Montana, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in February 2026",
+       ""
+      ],
+      [
+       "Added in July 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "NE": {
+     "say": [
+      "In Nebraska, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance and child care subsidies there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "NV": {
+     "say": [
+      "In Nevada, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in July 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "NH": {
+     "say": [
+      "In New Hampshire, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in March 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "NJ": {
+     "say": [
+      "In New Jersey, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ],
+      [
+       "Added in May 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "NM": {
+     "say": [
+      "In New Mexico, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in July 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "NY": {
+     "say": [
+      "In New York, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance and child care subsidies there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       "Some of the state’s rules are left out."
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "NC": {
+     "say": [
+      "In North Carolina, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance and child care subsidies there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "ND": {
+     "say": [
+      "In North Dakota, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits and help with energy bills.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in July 2026",
+       "Some of the state’s rules are left out."
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "No supplement listed",
+       "North Dakota has no supplement on the Social Security Administration’s list."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "OH": {
+     "say": [
+      "In Ohio, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in July 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "OK": {
+     "say": [
+      "In Oklahoma, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in July 2026",
+       ""
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "OR": {
+     "say": [
+      "In Oregon, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "PA": {
+     "say": [
+      "In Pennsylvania, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "RI": {
+     "say": [
+      "In Rhode Island, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in March 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "SC": {
+     "say": [
+      "In South Carolina, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in February 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in November 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "SD": {
+     "say": [
+      "In South Dakota, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in July 2026",
+       "Some of the state’s rules are left out."
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "TN": {
+     "say": [
+      "In Tennessee, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits and help with energy bills.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "No supplement listed",
+       "Tennessee has no supplement on the Social Security Administration’s list."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "TX": {
+     "say": [
+      "In Texas, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance and child care subsidies there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "UT": {
+     "say": [
+      "In Utah, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "VT": {
+     "say": [
+      "In Vermont, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in February 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "VA": {
+     "say": [
+      "In Virginia, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in April 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "WA": {
+     "say": [
+      "In Washington, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in May 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in May 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "WV": {
+     "say": [
+      "In West Virginia, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits and help with energy bills.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in June 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in November 2026",
+       ""
+      ],
+      [
+       "No supplement listed",
+       "West Virginia has no supplement on the Social Security Administration’s list."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "WI": {
+     "say": [
+      "In Wisconsin, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "Of these, it calculated only cash assistance there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "In our model before 2026",
+       ""
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       "Some of the state’s payments or rules are left out."
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    },
+    "WY": {
+     "say": [
+      "In Wyoming, PolicyEngine now calculates cash assistance, child care subsidies, unemployment benefits, help with energy bills and the state’s supplement to SSI.",
+      "It calculated none of these there at the end of 2025."
+     ],
+     "rows": [
+      [
+       "Added in January 2026",
+       ""
+      ],
+      [
+       "Added in August 2026",
+       ""
+      ],
+      [
+       "Added in December 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ],
+      [
+       "Added in October 2026",
+       ""
+      ]
+     ],
+     "has": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "tail": "It doesn’t cover every rule."
+    }
+   },
+   "all": [
+    "PolicyEngine calculates all five of these programs in every state that has them.",
+    "Six states have no supplement to SSI on the Social Security Administration’s list: Arizona, Arkansas, Mississippi, North Dakota, Tennessee and West Virginia."
+   ],
+   "copy": {
+    "all": "Copy a summary with a link",
+    "one": "Copy the {place} summary with a link",
+    "tail": "PolicyEngine, December 2026."
+   }
+  },
+  "who": {
+   "title": "Who used or cited PolicyEngine’s US model in 2026",
+   "description": "Public work in 2026 that used or cited PolicyEngine, with its source and date.",
+   "html": "<main><header class=\"w\"><h1>Who used or cited PolicyEngine’s US model in 2026</h1>\n<p class=\"dek\">We found and checked public work by 67 people and organizations that used the model, and 18 more that cited it or estimates made with it. This isn’t everyone who used PolicyEngine. We left out our own work, coursework, demos and personal scripts, and we say where our staff took part. Being listed doesn’t mean someone endorses us, and a check doesn’t mean the two sets of figures matched.</p></header>\n<div class=\"w\"><section class=\"names\"><h2>They ran our model or built on it <span>36</span></h2><ul><li><b>Amplifi</b><p>Uses PolicyEngine for the eligibility screening calculations in its Benefit Navigator.</p><p class=\"note\"><a href=\"https://www.amplifi.org/about-benefit-navigator\">Amplifi</a>, 2026</p></li><li><b>Back Road Creative</b><p>Built a year-end tax and retirement planner that computes taxes with PolicyEngine US.</p><p class=\"note\"><a href=\"https://github.com/Back-Road-Creative/yearend-planner\">GitHub</a>, October 15, 2026</p></li><li><b>Ben Unger</b><p>Used PolicyEngine US to calculate state income tax for 19 states in the BenchmarkUSA tax calculator, and compared the site&#x27;s own calculations with the model.</p><p class=\"note\"><a href=\"https://benchmarkusa.org/methodology\">BenchmarkUSA</a>, December 2026</p></li><li><b>Brookings Institution</b><p>Estimated the cost, distribution and poverty effects of two family tax credit proposals with PolicyEngine.</p><p class=\"note\"><a href=\"https://www.brookings.edu/wp-content/uploads/2026/06/Supporting_children_and_incentivizing_employment_July2026.pdf\">Brookings Institution</a>, July 2026</p></li><li><b>Common Sense Institute</b><p>Calculated 2025 state and federal income taxes for a model household with PolicyEngine for an affordability report.</p><p class=\"note\"><a href=\"https://commonsenseinstituteus.org/research/the-inflation-hangover-how-the-post-pandemic-price-surge-reshaped-affordability-in-america-copy/\">Common Sense Institute</a>, March 17, 2026</p></li><li><b>compare salary</b><p>Built a public salary comparison tool on tax tables generated with PolicyEngine US.</p><p class=\"note\"><a href=\"https://github.com/Sfeng666/compare-salary/blob/e2b9bf4901c25b931e625005ccbbfb6494116bd4/README.md\">GitHub repository Sfeng666/compare-salary</a>, October 16, 2026</p></li><li><b>DecisionIntake</b><p>Ran PolicyEngine-US on households to train a benefits screener that chooses which question to ask next.</p><p class=\"note\"><a href=\"https://decision-intake.vercel.app\">DecisionIntake</a>, 2026</p></li><li><b>Economic Innovation Group</b><p>Estimated federal tax liabilities with and without retirement contributions using PolicyEngine-US.</p><p class=\"note\"><a href=\"https://eig.org/retirement-fast-facts/\">Economic Innovation Group</a>, September 18, 2026</p></li><li><b>Economic Voting Engine</b><p>Ran PolicyEngine US to estimate what tax and benefit policies would be worth to example households, and published the results in an online tool.</p><p class=\"note\"><a href=\"https://github.com/buntui/Vote-With-Your-Wallet\">GitHub</a>, August 27, 2026</p></li><li><b>FGA Action</b><p>Modeled the revenue effects of a Vermont tax bill draft with the PolicyEngine-US package for legislative testimony.</p><p class=\"note\"><a href=\"https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Ways%20and%20Means/Bills/DR%2026-0804/W~Public%20Comment~FGA%20Action%20response%20to%2026-0804~4-21-2026.pdf\">Vermont General Assembly</a>, April 2026</p></li><li><b>Fiscal Consequences of AI Automation</b><p>Ran PolicyEngine-US to calculate benefits and tax credits in a model of how job losses from AI would affect public budgets.</p><p class=\"note\"><a href=\"https://github.com/AlexWszolek/AI-Automation-Fiscal-Simulator\">GitHub</a>, September 9, 2026</p></li><li><b>HotGap</b><p>Built a public tool that uses PolicyEngine US to compute taxes and benefits as a household&#x27;s pay rises.</p><p class=\"note\"><a href=\"https://github.com/mikewolfd/hotgap/blob/61d1818fa9accaa48a2547bf532765db5b338fa8/README.md\">GitHub repository mikewolfd/hotgap</a>, November 18, 2026</p></li><li><b>Invaro</b><p>Ran PolicyEngine US on the test scenarios for its tax engine.</p><p class=\"note\"><a href=\"https://github.com/Invaro/opentax-engine/blob/af4a2a1ec7e348d0f30d57ccee91eb58353d4b98/harness/results-policyengine.json\">Invaro (GitHub)</a>, July 23, 2026</p></li><li><b>Jak Potvin</b><p>Ran PolicyEngine US to compute the answer keys for a benchmark that tests whether AI models notice missing facts in benefits questions.</p><p class=\"note\"><a href=\"https://github.com/JakPot42/redtape\">GitHub</a>, October 2026</p></li><li><b>Joint Economic Committee Republicans</b><p>Ran PolicyEngine US to estimate tax liability and SNAP amounts for a calculator of the federal fiscal effects of immigration.</p><p class=\"note\"><a href=\"https://www.jec.senate.gov/public/index.cfm/republicans/2026/3/immigration-fiscal-impact-calculator\">U.S. Congress Joint Economic Committee</a>, March 17, 2026</p></li><li><b>Living Wage for Us</b><p>Used PolicyEngine&#x27;s version of TAXSIM, the National Bureau of Economic Research&#x27;s tax model, to calculate federal and state taxes in its US living wage estimates.</p><p class=\"note\"><a href=\"https://livingwageforus.org/wp-content/uploads/2026/11/LW4US_Living-Wage-Estimate-Methodology-Technical-Documentation_1.0.0-1.pdf\">Living Wage for Us</a>, November 6, 2026</p></li><li><b>Make Games Initiative</b><p>Built a test of AI agents&#x27; household tax planning that uses PolicyEngine US and Tax-Calculator to score their plans.</p><p class=\"note\"><a href=\"https://github.com/Make-Games-Initiative/leverbench/blob/f0a55e0ae4ac19ad6abcfd428824f6b094e86ff2/README.md\">GitHub repository Make-Games-Initiative/leverbench</a>, December 1, 2026</p></li><li><b>Matthew Unrath</b><p>Used PolicyEngine&#x27;s tax and benefit rules, with linked survey and administrative data, to measure how much of each extra dollar of earnings families lose to higher taxes and lower benefits.</p><p class=\"note\"><a href=\"https://www.irp.wisc.edu/wp/wp-content/uploads/2026/10/W140-2026-Benefit-Cliffs-Slides-Combined-10292026.pdf\">Institute for Research on Poverty, University of Wisconsin-Madison</a>, October 28, 2026</p></li><li><b>Matthew Yglesias</b><p>Used PolicyEngine with Claude to estimate how US federal tax revenue would change under Sweden&#x27;s income distribution.</p><p class=\"note\"><a href=\"https://x.com/mattyglesias/status/2133995422720926130\">Matthew Yglesias, on X</a>, December 18, 2026</p></li><li><b>Max Gravenstein</b><p>Ran PolicyEngine US on household survey data to test a flat tax and basic income design.</p><p class=\"note\"><a href=\"https://github.com/maxgravenstein/Policyplayground/blob/48fa2e25d08113e3efc5cd2c47e7931b8dd5ae52/README.md\">GitHub repository maxgravenstein/Policyplayground</a>, December 12, 2026</p></li><li><b>Mike Konczal</b><p>Ran PolicyEngine US to compute taxes and eligibility for Medicaid, the Children&#x27;s Health Insurance Program and premium tax credits in the starting data for PROMPT, a model of US health insurance coverage.</p><p class=\"note\"><a href=\"https://github.com/mtkonczal/prompt-health/blob/1de6e1dec0751373fa1991c88b89068953798fb3/base_file/policyengine/run_pe.py\">GitHub repository mtkonczal/prompt-health</a>, December 6, 2026</p></li><li><b>Niskanen Center</b><p>Worked with PolicyEngine to design a Rhode Island Child Tax Credit calculator and simulated the governor&#x27;s plan with it. PolicyEngine staff helped.</p><p class=\"note\"><a href=\"https://www.niskanencenter.org/rhode-island-child-tax-credit-would-be-bold-simple-and-fiscally-responsible/\">Niskanen Center</a>, January 13, 2026</p></li><li><b>Niti Labs LLC</b><p>Built TaxVant, a public tax planning tool, on PolicyEngine US.</p><p class=\"note\"><a href=\"https://taxvant.com/\">Niti Labs LLC</a>, 2026</p></li><li><b>Philipp Gandolfi</b><p>Used PolicyEngine US to compute the gross income two example households would need in each of three states to match the 2025 US median household income after taxes.</p><p class=\"note\"><a href=\"https://github.com/philipp-gandolfi/after-tax-76060/blob/41c1336723fc9a36769f16c971897fd3e920fb24/README.md\">GitHub repository philipp-gandolfi/after-tax-76060</a>, December 6, 2026</p></li><li><b>Prenatal-to-3 Policy Impact Center</b><p>Used PolicyEngine to calculate federal and state income taxes, tax credits and payroll taxes in its 2026 Policy Impact Calculator.</p><p class=\"note\"><a href=\"https://pn3policy.org/wp-content/uploads/2026/08/PN3PIC_MethodsSources_PolicyImpactCalculator_2026.pdf\">Prenatal-to-3 Policy Impact Center</a>, September 15, 2026</p></li><li><b>Progress and Poverty Institute</b><p>Modeled three property tax relief options for Maine in PolicyEngine for a state legislative task force.</p><p class=\"note\"><a href=\"https://legislature.maine.gov/doc/12515\">Maine Legislature</a>, June 5, 2026</p></li><li><b>Quala</b><p>Built free retirement and tax calculators whose federal and state tax simulation runs on PolicyEngine US.</p><p class=\"note\"><a href=\"https://github.com/sumanbhattacharya79-art/getquala-public/blob/d796b71d8a40a454034ea5791abbfe4cb37b80ff/README.md\">GitHub repository sumanbhattacharya79-art/getquala-public</a>, June 1, 2026</p></li><li><b>Richard W. Evans</b><p>Ran PolicyEngine US to compute North Carolina income tax for example filers under current law and a reform, for an article on the state&#x27;s tax triggers.</p><p class=\"note\"><a href=\"https://github.com/OpenSourceEcon/NC-TaxTriggers/blob/b022a4878808de1b041eda71c8fb09262a14df45/NC_TaxTriggers.ipynb\">GitHub repository OpenSourceEcon/NC-TaxTriggers</a>, May 8, 2026</p></li><li><b>Sane Wu</b><p>Used PolicyEngine US&#x27;s state income tax rules to estimate tax rates on entry-level wages for a paper on how the timing of visa fees affects international graduates.</p><p class=\"note\"><a href=\"https://github.com/sane-wu-berkeley/opt-talent-research/blob/7bd921e0a76c7d2e6d36e6cae71e92f563dd0415/paper/main.pdf\">GitHub repository sane-wu-berkeley/opt-talent-research</a>, December 11, 2026</p></li><li><b>Shirshak Jung Thapa</b><p>Ran made-up workers through PolicyEngine-US and four other calculators and compared the results with the Social Security Administration&#x27;s calculator.</p><p class=\"note\"><a href=\"https://zenodo.org/records/24376858/files/How_Accurate_Are_Open-Source_Social_Security_Calculators.pdf?download=1\">Zenodo</a>, November 19, 2026</p></li><li><b>State and local tax burden map</b><p>Used PolicyEngine US to calculate state income tax for one example family in every state, and local income tax only in New York, Maryland, Indiana and Delaware.</p><p class=\"note\"><a href=\"https://bsamos42.github.io/tax-burden-map/\">State and local tax burden map</a>, November 18, 2026</p></li><li><b>StateMove</b><p>Used PolicyEngine US to calculate state income tax in its Utah paycheck calculator.</p><p class=\"note\"><a href=\"https://state-move.com/take-home-pay/utah\">StateMove</a>, November 15, 2026</p></li><li><b>U.S. Bureau of Economic Analysis</b><p>Ran PolicyEngine to estimate tax liabilities for 2021 and later years in its national statistics on the distribution of personal income.</p><p class=\"note\"><a href=\"https://apps.bea.gov/data/special-topics/distribution-of-personal-income/national/technical-document.pdf\">U.S. Bureau of Economic Analysis</a>, June 16, 2026</p></li><li><b>University of Hawaiʻi Economic Research Organization (UHERO)</b><p>Used PolicyEngine US as the base for the household tax and benefit calculations in its review of Hawaiʻi&#x27;s tax system.</p><p class=\"note\"><a href=\"https://files.hawaii.gov/tax/stats/trc/docs2025/2026-11-24-UHERO-Final-Report-2026-11-21.pdf\">Hawaiʻi Department of Taxation website, for the Tax Review Commission</a>, November 21, 2026</p></li><li><b>Where-to-Live Explorer</b><p>Built a public calculator that uses PolicyEngine US to compute take-home pay across US metro areas.</p><p class=\"note\"><a href=\"https://wheretolivecalc.com/\">Where-to-Live Explorer</a>, December 19, 2026</p></li><li><b>Xamit Kadirbekov and Daniyal Kadirbekov</b><p>Checked how PolicyEngine-US calculates the 2025 deductions for tips and overtime pay against the IRS form, using made-up households.</p><p class=\"note\"><a href=\"https://zenodo.org/records/23618606\">Zenodo</a>, October 24, 2026</p></li></ul></section><section class=\"names\"><h2>They used our rules or figures <span>2</span></h2><ul><li><b>The Brookhaven Group, LLC</b><p>Built an IRA and Roth projection calculator that takes its federal tax rules from PolicyEngine US.</p><p class=\"note\"><a href=\"https://github.com/TheBrookhavenGroup/ira/blob/00508ae14c69feb395b06c73aa7fae27f7137dce/README.md\">GitHub repository TheBrookhavenGroup/ira</a>, December 8, 2026</p></li><li><b>firenum LLC</b><p>Used federal and state tax figures from PolicyEngine-US in its retirement planner and checked the planner&#x27;s tax results against the model.</p><p class=\"note\"><a href=\"https://firenum.com/guides/progress-tracker-calculations\">firenum</a>, November 10, 2026</p></li></ul></section><section class=\"names\"><h2>They checked their own figures or model against ours <span>29</span></h2><ul><li><b>Agentman</b><p>Compared its federal tax return calculations with PolicyEngine-US for made-up households.</p><p class=\"note\"><a href=\"https://github.com/Agentman-ai/taxman/blob/cdb4d36e15e9ee0f17ba0517afc8935a006bcdb9/evals/2025/results/scorecard-2025.md\">Agentman (GitHub)</a>, December 6, 2026</p></li><li><b>Bhav Jain</b><p>Checked a model of benefit cliffs (points where earning more leaves a household worse off) in Texas and Pennsylvania against PolicyEngine-US.</p><p class=\"note\"><a href=\"https://zenodo.org/records/24989062/files/benefit-cliff-atlas.pdf?download=1\">Zenodo</a>, December 8, 2026</p></li><li><b>IGNITECORE PTE. LTD.</b><p>Took the state income tax figures in its calculators from PolicyEngine US and checked its state income tax results against the model.</p><p class=\"note\"><a href=\"https://costbystate.com/methodology/\">CostByState</a>, July 8, 2026</p></li><li><b>Jiayi Weng</b><p>Compared a model of federal and California tax, written in the Lean proof language, with PolicyEngine US.</p><p class=\"note\"><a href=\"https://github.com/Trinkle23897/lean-us-ca-tax/blob/2deaa69c15e443dd40f293a7344936e882698dd0/CROSS_VALIDATION.md\">GitHub repository Trinkle23897/lean-us-ca-tax</a>, December 2, 2026</p></li><li><b>Lexifina</b><p>Compared its computer-checkable model of the US federal income tax with PolicyEngine US on sample households.</p><p class=\"note\"><a href=\"https://lexifina.com/blog/formalizing-the-us-tax-code\">Lexifina</a>, November 10, 2026</p></li><li><b>Logical Contracts</b><p>Translated PolicyEngine US&#x27;s code for SNAP, the Child Tax Credit and the Earned Income Tax Credit into Logical English, its rule-writing language, and compared the results with PolicyEngine US&#x27;s own.</p><p class=\"note\"><a href=\"https://github.com/LogicalContractsOrg/LogicalEnglish2/blob/50c1e06956dc70723b96527d4480f14af7985c7f/migration/openfisca/README.md\">GitHub repository LogicalContractsOrg/LogicalEnglish2</a>, December 13, 2026</p></li><li><b>Luke Newton</b><p>Checked the federal and state tax results of the Retirement Scenario Explorer against PolicyEngine-US through its public API.</p><p class=\"note\"><a href=\"https://zenodo.org/records/24060762/files/tax-benchmark-2026-11-07.pdf\">Zenodo</a>, November 7, 2026</p></li><li><b>M. Usman trading as SalaryHome</b><p>Ran randomly generated households through PolicyEngine-US to check the federal tax calculations in its paycheck calculators.</p><p class=\"note\"><a href=\"https://www.salaryhome.com/how-we-test/\">SalaryHome</a>, October 26, 2026</p></li><li><b>Miko LLC</b><p>Checked its take-home pay calculator and state tax rates and rules against PolicyEngine-US.</p><p class=\"note\"><a href=\"https://paybytown.com/methodology/\">PayByTown</a>, October 2026</p></li><li><b>Mugeon Kim</b><p>Checked the federal tax calculations in a study of Roth conversion schedules against PolicyEngine US.</p><p class=\"note\"><a href=\"https://github.com/Sselrats/lumpy-roth/blob/924ee5bde862b2db44f964645c418d89af643817/README.md\">GitHub repository Sselrats/lumpy-roth</a>, July 6, 2026</p></li><li><b>Mycelium</b><p>Compared its benefit eligibility rules with PolicyEngine US on made-up households.</p><p class=\"note\"><a href=\"https://github.com/mitchellhoward-netizen/Axolotl/blob/af1485b1a26ea976d4c5f437f5f0bfeab3c7b0c4/archive/crosscheck/README.md\">GitHub repository mitchellhoward-netizen/Axolotl</a>, October 7, 2026</p></li><li><b>Offer Calc</b><p>Checked the tax calculations in its job offer calculator against PolicyEngine US.</p><p class=\"note\"><a href=\"https://github.com/owencchapman24/offer-calc/blob/337c1f3bc90f8158cc689093520d1b4fe8c388e1/README.md\">GitHub repository owencchapman24/offer-calc</a>, December 11, 2026</p></li><li><b>PayGuess</b><p>Checked its paycheck tax calculator against PolicyEngine-US.</p><p class=\"note\"><a href=\"https://payguess.com/changelog\">PayGuess</a>, November 2, 2026</p></li><li><b>Peyton Thalman</b><p>Checked the tax answers in PlannerBench, a benchmark of AI models on retirement planning math, against PolicyEngine US.</p><p class=\"note\"><a href=\"https://github.com/peyton-thalman/plannerbench/blob/d693b9a4aaa93ce21fa7de5b0b1d64c84720c2b6/README.md\">GitHub repository peyton-thalman/plannerbench</a>, October 20, 2026</p></li><li><b>PVV Media Technologies</b><p>Compared its benefits calculator with PolicyEngine US for 55 example households in 11 states.</p><p class=\"note\"><a href=\"https://benefitscalculator.app/how-it-works/\">BenefitsCalculator.app</a>, November 4, 2026</p></li><li><b>Quentin.Code</b><p>Compared its take-home pay calculations with PolicyEngine-US for 15 areas in five states.</p><p class=\"note\"><a href=\"https://paycheck-engine.quentin.software/methodology/\">Paycheck Engine</a>, November 22, 2026</p></li><li><b>Retirement Figures</b><p>Checks its retirement planner&#x27;s federal tax and health insurance subsidy results against PolicyEngine US.</p><p class=\"note\"><a href=\"https://retirementfigures.com/tax-accuracy/\">Retirement Figures</a>, 2026</p></li><li><b>Satya Iluri</b><p>Compared the tax models in a set of financial planning calculators with PolicyEngine-US.</p><p class=\"note\"><a href=\"https://zenodo.org/records/22132070/files/concordance.pdf?download=1\">Zenodo</a>, August 2026</p></li><li><b>StatesCostOfLiving</b><p>Checked its state income tax calculations against PolicyEngine-US.</p><p class=\"note\"><a href=\"https://statescostofliving.com/methodology/\">StatesCostOfLiving</a>, December 2026</p></li><li><b>Tax Calculator (mbarany/tax-calculator)</b><p>Checked its New Jersey and New York tax calculator against PolicyEngine US and other calculators.</p><p class=\"note\"><a href=\"https://github.com/mbarany/tax-calculator/blob/61fb06f904386bcac4b29edeefdb276124349233/tests/oracles/results.md\">GitHub repository mbarany/tax-calculator</a>, December 10, 2026</p></li><li><b>Tax-Calculator</b><p>Compared Tax-Calculator&#x27;s federal tax results with PolicyEngine US through the PolicyEngine TAXSIM tool.</p><p class=\"note\"><a href=\"https://github.com/PSLmodels/Tax-Calculator/blob/2361a7c7f1f1021fa334a104b43f6c8ebb6ce0e5/taxcalc/validation/pe_taxsim/README.md\">GitHub repository PSLmodels/Tax-Calculator</a>, November 13, 2026</p></li><li><b>taxsim-py</b><p>Compared its federal and state tax calculations with PolicyEngine-US.</p><p class=\"note\"><a href=\"https://jrothbaum.github.io/taxsim_py/policyengine_recent_state_comparison/\">taxsim-py</a>, October 2026</p></li><li><b>TaxWren</b><p>Ran a script that compares its state income tax rates, brackets and standard deductions with PolicyEngine US.</p><p class=\"note\"><a href=\"https://taxwren.com/how-we-test\">TaxWren</a>, October 15, 2026</p></li><li><b>USA Calculators</b><p>Compared its federal income tax results for sample households with PolicyEngine before each release.</p><p class=\"note\"><a href=\"https://usa-calculators.com/editorial-policy/\">USA Calculators</a>, December 20, 2026</p></li><li><b>UsTaxes</b><p>Compared UsTaxes&#x27; 2025 federal calculations with PolicyEngine US and Tax-Calculator.</p><p class=\"note\"><a href=\"https://github.com/ustaxes/UsTaxes/blob/027dbbe1c61828007049a4b6e71cc5a812ef8122/oracle/README.md\">GitHub repository ustaxes/UsTaxes</a>, December 12, 2026</p></li><li><b>Verity</b><p>Compared its model of one married couple&#x27;s six-year US tax plan, written in the Lean proof language, with PolicyEngine US and Tax-Calculator.</p><p class=\"note\"><a href=\"https://github.com/lfglabs-dev/lean-tax/blob/8d243ef416a8fb43b4d3154d82254ea0ed7da498/README.md\">GitHub repository lfglabs-dev/lean-tax</a>, December 20, 2026</p></li><li><b>Where to Live and Work</b><p>Compared its state, federal and local tax calculations with PolicyEngine US for 4,180 cases.</p><p class=\"note\"><a href=\"https://github.com/hrishikeshkochale/Where-to-Live-and-Work\">GitHub</a>, December 16, 2026</p></li><li><b>Zachary Parolin, Selçuk Bedük and Philipp Spengler</b><p>Checked the state and federal tax rules in their own US safety net simulation against PolicyEngine-US.</p><p class=\"note\"><a href=\"https://oms-inet.files.svdcdn.com/production/files/Social_Protection_In_The_Age_Of_AI_How_Prepared_Is_The_American_Welfare_State_WP_Dec_26.pdf?dm=1796997282\">INET Oxford</a>, December 11, 2026</p></li><li><b>Ziya Yetiş</b><p>Checked 2026 tax, retirement savings, Social Security and Medicare figures, and a few 2027 tax figures, used on the FinanceRateCalc site against PolicyEngine-US.</p><p class=\"note\"><a href=\"https://github.com/financeratecalc/financeratecalc.github.io/blob/0bb7541bf3ee2c6500ba66b429baa98c3056578c/eval/cross-check-policyengine-2026-11-30.json\">FinanceRateCalc (GitHub)</a>, November 30, 2026</p></li></ul></section><section class=\"names\"><h2>They cited PolicyEngine or estimates made with it <span>18</span></h2><ul><li><b>The American Prospect</b><p>Reported PolicyEngine estimates of the distribution of two Senate tax proposals and the cost of one.</p><p class=\"note\"><a href=\"https://prospect.org/2026/03/16/democratic-presidential-contenders-new-idea-tax-cuts-van-hollen-booker/\">The American Prospect</a>, March 16, 2026</p></li><li><b>Committee for a Responsible Federal Budget</b><p>Reported PolicyEngine estimates of options for taxing Social Security benefits; PolicyEngine staff ran the simulations.</p><p class=\"note\"><a href=\"https://www.crfb.org/papers/new-approaches-social-security-benefit-taxation\">Committee for a Responsible Federal Budget</a>, July 30, 2026</p></li><li><b>Congresswoman Kristen McDonald Rivet</b><p>Reported PolicyEngine&#x27;s estimates of how many families would pay less tax under an Earned Income Tax Credit bill, and how the tax cut would be spread across income levels, in a press release.</p><p class=\"note\"><a href=\"https://mcdonaldrivet.house.gov/media/press-releases/icymi-congresswoman-mcdonald-rivet-introduces-game-changing-tax-cut-working\">Office of Congresswoman Kristen McDonald Rivet</a>, April 22, 2026</p></li><li><b>Discover DougCo</b><p>Reported PolicyEngine&#x27;s estimates, by congressional district, of how Colorado Amendment 87, a 2026 ballot measure for a graduated state income tax, would change what households pay.</p><p class=\"note\"><a href=\"https://www.discoverdougco.com/news/what-does-amendment-87-mean-for-douglas-county\">Discover DougCo</a>, September 23, 2026</p></li><li><b>Economic Progress Institute</b><p>Reported child poverty estimates from PolicyEngine for two Rhode Island Child Tax Credit proposals in testimony.</p><p class=\"note\"><a href=\"https://nmd.nyc3.cdn.digitaloceanspaces.com/epi/documents/testimonies/EPI-HJR7127-S2823-CTC-Senate-Finance-Committee.pdf\">Economic Progress Institute</a>, April 7, 2026</p></li><li><b>Elizabeth Lower-Basch</b><p>Cited PolicyEngine-US as a source for the number of states that have raised cash benefits since 2022 under Temporary Assistance for Needy Families (TANF).</p><p class=\"note\"><a href=\"https://www.clasp.org/wp-content/uploads/2026/08/working-paper-TANF30_August-2026.pdf\">CLASP</a>, August 2026</p></li><li><b>Fernando Hoces de la Guardia</b><p>Compared PolicyEngine&#x27;s revenue estimates for California&#x27;s Proposition 40, a 2026 ballot measure for a one-time tax on billionaires&#x27; wealth, with a reproduction of two other analyses.</p><p class=\"note\"><a href=\"https://fhoces.github.io/opa-prop40/comparison/site/repro.html\">fhoces.github.io (the author&#x27;s project site)</a>, October 19, 2026</p></li><li><b>KATU</b><p>Reported Oregon&#x27;s tax burden and affordability rankings from a study whose 2025 tax estimates came from PolicyEngine.</p><p class=\"note\"><a href=\"https://katu.com/news/local/oregon-ranks-fifth-least-affordable-state-as-essentials-cost-households-18300-more-report-institute-common-sense-oregon-portland-salem-affordability-pay-gains-housing-child-care-shelter-health-medical-debt-loans-money-consumer-economy-moving-pnw\">KATU</a>, March 23, 2026</p></li><li><b>Orphe Divounguy</b><p>Reported a PolicyEngine household example in an analysis of a proposed New York City tax plan.</p><p class=\"note\"><a href=\"https://www.orphedivounguy.com/mamdanis-tax-plan-would-boost-nycs-budget-by-6-3-billion-but-at-an-economic-cost/\">Orphe Divounguy</a>, December 14, 2026</p></li><li><b>Protect Our Healthcare Coalition</b><p>Cited a PolicyEngine child poverty estimate in testimony on a Rhode Island bill to create a state Child Tax Credit.</p><p class=\"note\"><a href=\"https://www.rilegislature.gov/Special/comdoc/House%20Finance%202026/05-07-2026--H8338--Alexandra_Steinberg--FIN.pdf\">Rhode Island General Assembly (committee document)</a>, May 7, 2026</p></li><li><b>Rhode Island KIDS COUNT</b><p>Cited PolicyEngine&#x27;s estimates for a proposed state Child Tax Credit in testimony to a Rhode Island House committee.</p><p class=\"note\"><a href=\"https://www.rilegislature.gov/Special/comdoc/House%20Finance%202026/05-07-2026--H8338--Michaela_Carroll%28RI%20Kids%20Count%29--FIN.pdf\">Rhode Island General Assembly (committee document)</a>, May 7, 2026</p></li><li><b>Searchlight Institute</b><p>Cited PolicyEngine&#x27;s estimate of the revenue from charging federal unemployment tax on more of each worker&#x27;s pay, in a report on unemployment insurance.</p><p class=\"note\"><a href=\"https://web.archive.org/web/20261008154132/https://www.searchlightinstitute.org/research/dignity-in-looking-for-work-enhancing-unemployment-insurance-benefits-the-jfk-way/\">Searchlight Institute</a>, October 8, 2026</p></li><li><b>Senator Cory Booker</b><p>Included PolicyEngine&#x27;s estimates for the senator&#x27;s income tax bill in a press release that collects coverage of it. PolicyEngine staff ran the numbers.</p><p class=\"note\"><a href=\"https://www.booker.senate.gov/news/press/what-theyre-saying-booker-announces-keep-your-pay-act-to-provide-wallet-relief-and-put-more-money-in-your-pocket\">Office of Senator Cory Booker</a>, March 20, 2026</p></li><li><b>Sojourner House</b><p>Cited a PolicyEngine child poverty estimate in testimony on a Rhode Island bill to create a state Child Tax Credit.</p><p class=\"note\"><a href=\"https://www.rilegislature.gov/Special/comdoc/House%20Finance%202026/05-07-2026--H8338--Jessica_Kiebler%28Sojourner%20House%29--FIN.pdf\">Rhode Island General Assembly (committee document)</a>, May 7, 2026</p></li><li><b>Thomson Reuters Tax &amp; Accounting</b><p>Reported PolicyEngine&#x27;s estimates for an Earned Income Tax Credit bill in a news story.</p><p class=\"note\"><a href=\"https://tax.thomsonreuters.com/news/bill-seeks-earned-income-tax-credit-boost-per-child-for-working-parents/\">Thomson Reuters Tax &amp; Accounting</a>, April 20, 2026</p></li><li><b>TodayWhy</b><p>Reported a PolicyEngine revenue estimate for California&#x27;s Proposition 40, a 2026 ballot measure for a one-time tax on billionaires&#x27; wealth, in an explainer.</p><p class=\"note\"><a href=\"https://todaywhy.com/prop-40-california/\">TodayWhy</a>, November 2, 2026</p></li><li><b>Urban-Brookings Tax Policy Center</b><p>Cited PolicyEngine&#x27;s estimate of how the individual income tax changes in the 2025 tax law (Public Law 119-21) would affect federal revenue.</p><p class=\"note\"><a href=\"https://www.brookings.edu/wp-content/uploads/2026/03/OBBBA_Preliminary_Assessment_2026-03-23-1.pdf\">Brookings Institution</a>, March 23, 2026</p></li><li><b>Washington Center for Equitable Growth</b><p>Reported top income thresholds supplied by PolicyEngine staff in a table comparing tax models.</p><p class=\"note\"><a href=\"https://www.equitablegrowth.org/wp-content/uploads/2026/05/Defining-top-wealth-and-income-thresholds-for-U.S.-tax-policy-design-and-analysis.pdf\">Washington Center for Equitable Growth</a>, May 2026</p></li></ul></section></div><footer class=\"w\"><div class=\"foot\"><p><a href=\"https://policyengine.org/us/2026-year-in-review/states\">See what you can now calculate</a></p></div></footer></main>"
+  },
+  "story": {
+   "title": "PolicyEngine in 2026",
+   "description": "A national statistic, a Colorado ballot measure, a parent in Alabama and a Child Tax Credit in Rhode Island: what happened with PolicyEngine in 2026.",
+   "film": true,
+   "html": "<main class=\"story\"><header class=\"w\"><h1>PolicyEngine in 2026</h1><p class=\"dek\">A national statistic, a Colorado ballot measure, a parent in Alabama and a Child Tax Credit in Rhode Island.</p></header><figure class=\"w film\"><video controls playsinline preload=\"none\" poster=\"/2026-year-in-review/film.jpg\" src=\"/2026-year-in-review/film.mp4\" aria-label=\"PolicyEngine in 2026, a film with music and no speech\"></video><figcaption>Our year in under two minutes, with music and no speech.</figcaption></figure><div class=\"w\"><p>By the end of 2025, we had four projects under way. We had <a href=\"https://policyengine.org/us/research/policyengine-nber-mou-taxsim\">signed an agreement with the National Bureau of Economic Research</a> to build an open-source emulator of TAXSIM, the tax calculator that economists have used since the 1970s. We had begun to estimate what a policy would do in each congressional district. We had set out to calculate cash assistance and child care subsidies in every state. And with the Niskanen Center, we had built a calculator for a Rhode Island tax credit that didn’t exist yet.</p><figure class=\"s-tlf\"><svg viewBox=\"0 0 400 314\" role=\"img\" aria-label=\"TAXSIM emulator: agreement September 2025, published February 2026, national statistics June 2026. Congressional district estimates: announced July 2025, in local news September 2026. State rules in every state and DC: announced December 2025, cash aid February 2026, child care August 2026. Rhode Island Child Tax Credit: calculator October 2025, proposal January 2026, law June 2026.\"><line x1=\"138.0\" x2=\"138.0\" y1=\"0\" y2=\"312\" class=\"s-tj\"/><text x=\"132.0\" y=\"12\" class=\"s-tm\" text-anchor=\"end\">2025</text><text x=\"144.0\" y=\"12\" class=\"s-tm\">2026</text><text x=\"8\" y=\"40\" class=\"s-tn\">TAXSIM emulator</text><line x1=\"65.7\" x2=\"251.7\" y1=\"58\" y2=\"58\" class=\"s-tl\"/><circle cx=\"65.7\" cy=\"58\" r=\"5.5\" class=\"s-d25\"/><text x=\"65.7\" y=\"78\" class=\"s-tm\" text-anchor=\"middle\">Agreement</text><circle cx=\"169.0\" cy=\"58\" r=\"5.5\" class=\"s-on\"/><text x=\"169.0\" y=\"78\" class=\"s-tm\" text-anchor=\"middle\">Published</text><circle cx=\"251.7\" cy=\"58\" r=\"5.5\" class=\"s-on\"/><text x=\"246.7\" y=\"78\" class=\"s-tm\" text-anchor=\"start\">National statistics</text><text x=\"8\" y=\"114\" class=\"s-tn\">Congressional district estimates</text><line x1=\"24.3\" x2=\"313.7\" y1=\"132\" y2=\"132\" class=\"s-tl\"/><circle cx=\"24.3\" cy=\"132\" r=\"5.5\" class=\"s-d25\"/><text x=\"19.3\" y=\"152\" class=\"s-tm\" text-anchor=\"start\">Announced</text><circle cx=\"313.7\" cy=\"132\" r=\"5.5\" class=\"s-on\"/><text x=\"313.7\" y=\"152\" class=\"s-tm\" text-anchor=\"middle\">In local news</text><text x=\"8\" y=\"188\" class=\"s-tn\">State rules in every state and DC</text><line x1=\"127.7\" x2=\"293.0\" y1=\"206\" y2=\"206\" class=\"s-tl\"/><circle cx=\"127.7\" cy=\"206\" r=\"5.5\" class=\"s-d25\"/><text x=\"132.7\" y=\"226\" class=\"s-tm\" text-anchor=\"end\">Announced</text><circle cx=\"169.0\" cy=\"206\" r=\"5.5\" class=\"s-on\"/><text x=\"164.0\" y=\"226\" class=\"s-tm\" text-anchor=\"start\">Cash aid</text><circle cx=\"293.0\" cy=\"206\" r=\"5.5\" class=\"s-on\"/><text x=\"293.0\" y=\"226\" class=\"s-tm\" text-anchor=\"middle\">Child care</text><text x=\"8\" y=\"262\" class=\"s-tn\">Rhode Island Child Tax Credit</text><line x1=\"86.3\" x2=\"251.7\" y1=\"280\" y2=\"280\" class=\"s-tl\"/><circle cx=\"86.3\" cy=\"280\" r=\"5.5\" class=\"s-d25\"/><text x=\"86.3\" y=\"300\" class=\"s-tm\" text-anchor=\"middle\">Calculator</text><circle cx=\"148.3\" cy=\"280\" r=\"5.5\" class=\"s-on\"/><text x=\"143.3\" y=\"300\" class=\"s-tm\" text-anchor=\"start\">Proposal</text><circle cx=\"251.7\" cy=\"280\" r=\"5.5\" class=\"s-on\"/><text x=\"251.7\" y=\"300\" class=\"s-tm\" text-anchor=\"middle\">Law</text></svg><figcaption>Gray marks 2025, teal marks 2026.</figcaption></figure><h2>Taxes in the national statistics</h2><p>The US Bureau of Economic Analysis estimates how income is spread across American households, before and after taxes. To work out the taxes, <a href=\"https://apps.bea.gov/data/special-topics/distribution-of-personal-income/national/technical-document.pdf\">it uses</a> the National Bureau of Economic Research’s TAXSIM-35 for 2000 through 2020 and PolicyEngine for 2021 onward. The bureau described that method in June, when it released its newest estimates.</p><p>Researchers can give our emulator the same files they give TAXSIM-35 and get tax estimates back in TAXSIM’s format. For tax years from 2021, the emulator calculates them with PolicyEngine. We published the emulator <a href=\"https://pypi.org/project/policyengine-taxsim/\">on PyPI</a>, where Python users install software, in February.</p><h2>A ballot measure, district by district</h2><p>In September, Coloradans were weighing Amendment 87, which would have the state tax higher incomes at higher rates. The local site Discover DougCo wrote that no one had published estimates for Douglas County, so it <a href=\"https://www.discoverdougco.com/news/what-does-amendment-87-mean-for-douglas-county\">reported ours</a> for the two congressional districts that cover it. Its readers could see what share of households in each district would pay less, what share would pay more, and the average change in household income.</p><p>We analyzed <a href=\"https://policyengine.org/us/ballot-measures-2026\">seven tax and benefit measures</a> that voters in five states decided on November 3.</p><h2>One parent, four programs</h2><p>When a parent in Alabama loses her job, she may qualify for unemployment benefits, cash assistance, child care subsidies and help with her energy bills. Alabama sets many of the rules for each. At the start of 2026, our model could work out her taxes, her food assistance through SNAP and whether she qualified for Medicaid. It covered none of those four programs in Alabama or in 24 other states.</p><figure><svg viewBox=\"0 0 640 338\" role=\"img\" aria-label=\"Number of states and DC, out of 51, for which the model calculates each program from the end of 2025 to December 20, 2026. Cash assistance: 26 at the end of 2025, 51 on December 20, 2026, Alabama from February. Child care: 8 at the end of 2025, 51 on December 20, 2026, Alabama from June. Energy bills: 4 at the end of 2025, 51 on December 20, 2026, Alabama from October. Unemployment benefits: 0 at the end of 2025, 51 on December 20, 2026, Alabama from August.\"><text x=\"8\" y=\"15\" class=\"s-n\">Cash assistance</text><text x=\"632\" y=\"15\" class=\"s-v\" text-anchor=\"end\">26 to 51 of 51</text><rect x=\"10.0\" y=\"43.6\" width=\"44.0\" height=\"22.4\" class=\"s-off\"/><rect x=\"58.0\" y=\"28.0\" width=\"44.0\" height=\"38.0\" class=\"s-off\"/><rect x=\"106.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"154.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"202.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"250.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"298.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"346.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"394.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"442.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"490.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"538.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"586.0\" y=\"22.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><line x1=\"8\" x2=\"632\" y1=\"66\" y2=\"66\" class=\"s-b\"/><text x=\"8\" y=\"97\" class=\"s-n\">Child care</text><text x=\"632\" y=\"97\" class=\"s-v\" text-anchor=\"end\">8 to 51 of 51</text><rect x=\"10.0\" y=\"141.1\" width=\"44.0\" height=\"6.9\" class=\"s-off\"/><rect x=\"58.0\" y=\"141.1\" width=\"44.0\" height=\"6.9\" class=\"s-off\"/><rect x=\"106.0\" y=\"141.1\" width=\"44.0\" height=\"6.9\" class=\"s-off\"/><rect x=\"154.0\" y=\"138.5\" width=\"44.0\" height=\"9.5\" class=\"s-off\"/><rect x=\"202.0\" y=\"132.5\" width=\"44.0\" height=\"15.5\" class=\"s-off\"/><rect x=\"250.0\" y=\"129.9\" width=\"44.0\" height=\"18.1\" class=\"s-off\"/><rect x=\"298.0\" y=\"115.2\" width=\"44.0\" height=\"32.8\" class=\"s-on\"/><rect x=\"346.0\" y=\"109.2\" width=\"44.0\" height=\"38.8\" class=\"s-on\"/><rect x=\"394.0\" y=\"104.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"442.0\" y=\"104.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"490.0\" y=\"104.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"538.0\" y=\"104.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"586.0\" y=\"104.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><line x1=\"8\" x2=\"632\" y1=\"148\" y2=\"148\" class=\"s-b\"/><text x=\"8\" y=\"179\" class=\"s-n\">Energy bills</text><text x=\"632\" y=\"179\" class=\"s-v\" text-anchor=\"end\">4 to 51 of 51</text><rect x=\"10.0\" y=\"226.5\" width=\"44.0\" height=\"3.5\" class=\"s-off\"/><rect x=\"58.0\" y=\"226.5\" width=\"44.0\" height=\"3.5\" class=\"s-off\"/><rect x=\"106.0\" y=\"226.5\" width=\"44.0\" height=\"3.5\" class=\"s-off\"/><rect x=\"154.0\" y=\"226.5\" width=\"44.0\" height=\"3.5\" class=\"s-off\"/><rect x=\"202.0\" y=\"225.7\" width=\"44.0\" height=\"4.3\" class=\"s-off\"/><rect x=\"250.0\" y=\"225.7\" width=\"44.0\" height=\"4.3\" class=\"s-off\"/><rect x=\"298.0\" y=\"225.7\" width=\"44.0\" height=\"4.3\" class=\"s-off\"/><rect x=\"346.0\" y=\"225.7\" width=\"44.0\" height=\"4.3\" class=\"s-off\"/><rect x=\"394.0\" y=\"225.7\" width=\"44.0\" height=\"4.3\" class=\"s-off\"/><rect x=\"442.0\" y=\"225.7\" width=\"44.0\" height=\"4.3\" class=\"s-off\"/><rect x=\"490.0\" y=\"192.9\" width=\"44.0\" height=\"37.1\" class=\"s-on\"/><rect x=\"538.0\" y=\"186.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><rect x=\"586.0\" y=\"186.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><line x1=\"8\" x2=\"632\" y1=\"230\" y2=\"230\" class=\"s-b\"/><text x=\"8\" y=\"261\" class=\"s-n\">Unemployment benefits</text><text x=\"632\" y=\"261\" class=\"s-v\" text-anchor=\"end\">0 to 51 of 51</text><rect x=\"10.0\" y=\"312.0\" width=\"44.0\" height=\"0.0\" class=\"s-off\"/><rect x=\"58.0\" y=\"312.0\" width=\"44.0\" height=\"0.0\" class=\"s-off\"/><rect x=\"106.0\" y=\"312.0\" width=\"44.0\" height=\"0.0\" class=\"s-off\"/><rect x=\"154.0\" y=\"312.0\" width=\"44.0\" height=\"0.0\" class=\"s-off\"/><rect x=\"202.0\" y=\"311.1\" width=\"44.0\" height=\"0.9\" class=\"s-off\"/><rect x=\"250.0\" y=\"310.3\" width=\"44.0\" height=\"1.7\" class=\"s-off\"/><rect x=\"298.0\" y=\"310.3\" width=\"44.0\" height=\"1.7\" class=\"s-off\"/><rect x=\"346.0\" y=\"310.3\" width=\"44.0\" height=\"1.7\" class=\"s-off\"/><rect x=\"394.0\" y=\"306.8\" width=\"44.0\" height=\"5.2\" class=\"s-on\"/><rect x=\"442.0\" y=\"306.8\" width=\"44.0\" height=\"5.2\" class=\"s-on\"/><rect x=\"490.0\" y=\"306.8\" width=\"44.0\" height=\"5.2\" class=\"s-on\"/><rect x=\"538.0\" y=\"306.8\" width=\"44.0\" height=\"5.2\" class=\"s-on\"/><rect x=\"586.0\" y=\"268.0\" width=\"44.0\" height=\"44.0\" class=\"s-on\"/><line x1=\"8\" x2=\"632\" y1=\"312\" y2=\"312\" class=\"s-b\"/><text x=\"32.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">D</text><text x=\"80.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">J</text><text x=\"128.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">F</text><text x=\"176.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">M</text><text x=\"224.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">A</text><text x=\"272.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">M</text><text x=\"320.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">J</text><text x=\"368.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">J</text><text x=\"416.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">A</text><text x=\"464.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">S</text><text x=\"512.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">O</text><text x=\"560.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">N</text><text x=\"608.0\" y=\"330\" class=\"s-m\" text-anchor=\"middle\">D</text></svg><figcaption>States and DC in our model at the end of each month from December 2025, and on December 20, 2026. Bars turn teal once Alabama’s program is in.</figcaption></figure><p>By the end of February, we could calculate <a href=\"https://policyengine.org/us/research/tanf-50-state-coverage\">cash assistance in all 50 states and DC</a>, up from 26. By August, we could do the same for child care subsidies. In most of those places, the calculation depends on the hours or days of care. We then added regular help with energy bills and regular unemployment benefits. By December, our model could estimate all four programs for a family like hers in any state or DC.</p><h2>A credit in Rhode Island</h2><p>Before Rhode Island Governor Dan McKee proposed a tax credit of $325 a child in January, <a href=\"https://policyengine.org/us/research/ri-ctc-calculator-press-release\">his office tested designs</a> in the calculator. In May, Rhode Island KIDS COUNT <a href=\"https://www.rilegislature.gov/Special/comdoc/House%20Finance%202026/05-07-2026--H8338--Michaela_Carroll%28RI%20Kids%20Count%29--FIN.pdf\">asked lawmakers for $650</a> and cited our estimates for that plan. The General Assembly passed a budget with a credit of up to $330 a child, starting in 2027. The governor <a href=\"https://governor.ri.gov/press-releases/governor-mckee-signs-fiscal-year-2027-budget-advancing-key-affordability-all\">signed it on June 12</a>, and five days later we added the credit to our model.</p><h2>In Congress and the statehouses</h2><p>Joint Economic Committee Republicans used PolicyEngine to estimate taxes and SNAP in <a href=\"https://www.jec.senate.gov/public/index.cfm/republicans/2026/3/immigration-fiscal-impact-calculator\">a calculator of immigration’s effect on the federal budget</a>. Senator Cory Booker’s office <a href=\"https://www.booker.senate.gov/news/press/what-theyre-saying-booker-announces-keep-your-pay-act-to-provide-wallet-relief-and-put-more-money-in-your-pocket\">shared our estimates</a> for his income tax bill. FGA Action used the model to <a href=\"https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Ways%20and%20Means/Bills/DR%2026-0804/W~Public%20Comment~FGA%20Action%20response%20to%2026-0804~4-21-2026.pdf\">argue against a draft tax bill in Vermont</a>, and the Progress and Poverty Institute modeled <a href=\"https://legislature.maine.gov/doc/12515\">three property tax proposals</a> for a Maine task force.</p><h2>From the House of Lords to Budget day</h2><p>In January, the data science team at Number 10 published an article on how it had adapted our open-source UK model for estimates that it labels experimental. In February, Baroness Kramer told the House of Lords about <a href=\"https://hansard.parliament.uk/Lords/2026-02-24/debates/A381F7D6-0A3C-48FD-8D9E-67751E25877A/details\">Commons Library research that used PolicyEngine</a>. It looked at who would gain if people could pay more into a pension through salary sacrifice before National Insurance applied.</p><p>In October, the food bank charity Trussell published <a href=\"https://cms.trussell.org.uk/sites/default/files/2026-10/severe_hardship_update_2026.pdf\">projections of severe hardship</a> that WPI Economics made with the model. A week later, on October 28, the government set out its Autumn Budget, and we <a href=\"https://policyengine.org/uk/autumn-budget-2026\">published seven analyses</a> that day, from fuel duty to the State Pension. In December, we followed with <a href=\"https://policyengine.org/uk/scottish-budget-2027-28\">the Scottish Budget</a>.</p><figure class=\"road\"><div><img src=\"/2026-year-in-review/photos/the-hague.jpg\" alt=\"Two people beside a banner that reads Rules as Code Europe: Scale Up Our Efforts\" width=\"760\" height=\"507\" loading=\"lazy\"><img src=\"/2026-year-in-review/photos/chicago.jpg\" alt=\"Three people in front of a Code for America Summit backdrop\" width=\"760\" height=\"507\" loading=\"lazy\"><img src=\"/2026-year-in-review/photos/bellagio.jpg\" alt=\"A group beside Lake Como\" width=\"760\" height=\"507\" loading=\"lazy\"><img src=\"/2026-year-in-review/photos/brussels.jpg\" alt=\"Three people, one jumping, beside a research poster\" width=\"760\" height=\"507\" loading=\"lazy\"><img src=\"/2026-year-in-review/photos/brussels-talk.jpg\" alt=\"A speaker in front of a green chalkboard\" width=\"760\" height=\"507\" loading=\"lazy\"><img src=\"/2026-year-in-review/photos/berlin.jpg\" alt=\"A person in a suit beside the European Union and German flags\" width=\"760\" height=\"507\" loading=\"lazy\"></div><figcaption>On the road in The Hague, Chicago, Bellagio, Brussels and Berlin.</figcaption></figure><h2>New in 2026</h2><p>On April 1, we announced the <a href=\"https://policyengine.org/us/pe84\">PE-84</a>, the world’s first graphing microsimulator, from $1,299. Please don’t try to order one.</p><figure class=\"calc\"><img src=\"/2026-year-in-review/photos/pe-84.png\" alt=\"The PE-84, a mock graphing calculator with keys such as REFORM, VAT and GINI\" width=\"420\" height=\"794\" loading=\"lazy\"></figure><p>Our real calculator is <a href=\"https://app.policyengine.org/us\">a new app</a> where anyone can search the rules, change them, and see the effects by congressional district.</p><p>People who use Claude Code, Codex or other AI agents can add <a href=\"https://policyengine.org/us/ai-agents\">our plugin or its skills</a> and ask policy questions in plain English.</p><p>Many benefits shrink as pay rises. In April, we also launched <a href=\"https://policyengine.org/us/cliffwatch\">CliffWatch</a>, which shows how much of a raise a household would keep.</p><p>People now ask AI models how much tax they owe and which benefits they qualify for. In June, we launched <a href=\"https://policybench.org\">PolicyBench</a> to compare their answers with our own calculations. In September, the Journal of Open Source Software published <a href=\"https://doi.org/10.21105/joss.11115\">our peer-reviewed paper</a> on the Python package that runs our models.</p><p>In December, the writer Matthew Yglesias wondered how much federal tax the US would collect if Americans’ incomes were spread out like Swedes’. He <a href=\"https://x.com/mattyglesias/status/2133995422720926130\">worked it out</a> with Claude and PolicyEngine.</p></div><footer class=\"w\"><div class=\"foot\"><nav aria-label=\"More about 2026\"><div><a href=\"https://policyengine.org/us/2026-year-in-review/states\">See what we calculate in your state</a></div><div><a href=\"https://policyengine.org/uk/2026-year-in-review\">What we calculate in the UK</a></div><div><a href=\"https://policyengine.org/us/2026-year-in-review/who\">Who used or cited our US model</a></div><div><a href=\"https://policyengine.org/uk/2026-year-in-review/who\">Who used or cited our UK model</a></div></nav><p>December 31, 2026. State counts checked against version 2.230.2 of our US model, policyengine-us.</p></div></footer></main>"
+  }
+ },
+ "uk": {
+  "title": "PolicyEngine in 2026: what it now calculates in the UK",
+  "description": "Scottish Child Payment, Council Tax Reduction, support for students and more: what PolicyEngine’s UK model calculated for the first time in 2026.",
+  "html": "<main>\n<header class=\"w\"><h1>We added at least 27 UK taxes, benefits and savings rules to PolicyEngine in 2026</h1>\n<p class=\"dek\">PolicyEngine is a non-profit’s free, open-source software that calculates taxes and benefits. Below are 27 that our UK model calculated for the first time in 2026, sorted by the question each one answers. We added others too, such as Maintenance Loans for students in England, child maintenance rates, Carer Support Payment in Scotland and Welsh income tax rates. You can run all of them with our Python package.</p>\n<p class=\"act top\"><a class=\"btn\" href=\"https://pypi.org/project/policyengine-uk/3.26.5/\">Get the Python package</a></p></header>\n<figure class=\"w film\"><video controls playsinline preload=\"none\" poster=\"/2026-year-in-review/film-uk.jpg\" src=\"/2026-year-in-review/film-uk.mp4\" aria-label=\"PolicyEngine in the UK in 2026, a film with music and no speech\"></video><figcaption>Our UK year in a little over a minute, with music and no speech.</figcaption></figure>\n<section class=\"w\" aria-labelledby=\"q\"><div class=\"ask\"><h2 id=\"q\">What it calculates, and for which nations</h2>\n<p class=\"sub\">These calculations are partial: some rules, payments or places are left out. A blank means our model doesn’t calculate it there. The scheme, or a similar one, may still exist.</p>\n<table class=\"nations\" aria-labelledby=\"q\"><thead><tr><td></td><th scope=\"col\"><span class=\"full\">England</span><span class=\"abbr\" aria-hidden=\"true\">Eng</span></th><th scope=\"col\"><span class=\"full\">Scotland</span><span class=\"abbr\" aria-hidden=\"true\">Scot</span></th><th scope=\"col\"><span class=\"full\">Wales</span><span class=\"abbr\" aria-hidden=\"true\">Wales</span></th><th scope=\"col\"><span class=\"full\">Northern Ireland</span><span class=\"abbr\" aria-hidden=\"true\">NI</span></th></tr></thead><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">What would a family in Scotland get for its children?</th></tr><tr><th scope=\"row\">Scottish Child Payment<small>Main rules, for whole years. Leaves out the extra payment when a child dies.</small></th><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Best Start Grant</th><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Best Start Foods</th><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Child Disability Payment<small>You enter the award level.</small></th><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr></tbody><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">What would someone get for a disability or a bereavement?</th></tr><tr><th scope=\"row\">Adult Disability Payment<small>You enter the award level.</small></th><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Bereavement Support Payment<small>You enter the rate and the number of payments.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr></tbody><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">How much would Council Tax Reduction take off a household’s bill?</th></tr><tr><th scope=\"row\">Council Tax Reduction<small>In England: pensioners everywhere, and working-age people in Kingston upon Thames, Merton, Newham, Oxford and Westminster.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td></tr></tbody><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">How much help would a household get with energy bills?</th></tr><tr><th scope=\"row\">Household Energy Payment</th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Warm Home Discount</th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Winter Heating Payment</th><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Child Winter Heating Payment</th><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr></tbody><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">What support would a student get?</th></tr><tr><th scope=\"row\">Childcare Grant<small>You enter childcare costs and that the student is full-time.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Parents’ Learning Allowance</th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Adult Dependants’ Grant</th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Disabled Students’ Allowance<small>You enter the support costs.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Travel Grant<small>You enter the placement and travel costs.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">16 to 19 Bursary Fund<small>For students in set groups, such as those in care. You enter their costs.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td></tr><tr><th scope=\"row\">Education Maintenance Allowance<small>You enter the course, assessed income and weeks. In Scotland: Highland schools only.</small></th><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr></tbody><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">What help would a parent in Wales get with childcare?</th></tr><tr><th scope=\"row\">Childcare Offer for Wales</th><td><span class=\"vh\">not calculated</span></td><td><span class=\"vh\">not calculated</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><span class=\"vh\">not calculated</span></td></tr></tbody><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">How much duty is there on a household’s car, alcohol, tobacco and gambling?</th></tr><tr><th scope=\"row\">Vehicle excise duty<small>You enter the car’s details.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr><tr><th scope=\"row\">Alcohol duty<small>You enter how much they buy.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr><tr><th scope=\"row\">Tobacco duty<small>You enter how much they buy.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr><tr><th scope=\"row\">Gambling duties<small>You enter how much they lose, and what they spend on National Lottery tickets.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr></tbody><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">Is someone over the ISA limits, and what Lifetime ISA bonus would they get?</th></tr><tr><th scope=\"row\">ISA subscription limits<small>You enter what they pay in.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr><tr><th scope=\"row\">Lifetime ISA<small>You enter what they pay in.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr></tbody><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">What could someone aged 80 or over with little or no basic State Pension get?</th></tr><tr><th scope=\"row\">Category D State Pension<small>You enter any other basic State Pension and that they meet the residence rules.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr></tbody><tbody><tr class=\"g\"><th colspan=\"5\" scope=\"rowgroup\">What was the one-off Covid-19 payment to tax credit claimants in 2021?</th></tr><tr><th scope=\"row\">Covid-19 payment<small>You enter that the claim qualified.</small></th><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td><td><i class=\"m\"></i><span class=\"vh\">yes</span></td></tr></tbody></table>\n</div></section>\n<section class=\"w sec\" aria-labelledby=\"before\"><h2 id=\"before\">Before you use a result</h2><dl>\n<dt>New to our model, not new</dt><dd>Many of these taxes and benefits have run for years.</dd>\n<dt>A calculation isn’t a decision</dt><dd>The body that runs the scheme or collects the tax decides what someone gets or owes.</dd></dl></section>\n<footer class=\"w\"><div class=\"foot\"><p><a href=\"https://policyengine.org/uk/2026-year-in-review/who\">See who used or cited PolicyEngine in 2026</a>, in the public work we found and checked. See also <a href=\"https://policyengine.org/us/2026-year-in-review/states\">what’s new in the US model</a>.</p>\n<p><a href=\"https://policyengine.org/us/2026-year-in-review\">Read the story of our 2026</a>, across the US and the UK.</p>\n<p>31 December 2026. Checked against version 3.26.5 of our UK model, policyengine-uk.</p></div></footer>\n</main>",
+  "data": {
+   "kind": "uk"
+  },
+  "who": {
+   "title": "Who used or cited PolicyEngine’s UK model in 2026",
+   "description": "Public work in 2026 that used or cited PolicyEngine, with its source and date.",
+   "html": "<main><header class=\"w\"><h1>Who used or cited PolicyEngine’s UK model in 2026</h1>\n<p class=\"dek\">We found and checked public work by 16 people and organisations that used the model, and 23 more that cited it or estimates made with it. This isn’t everyone who used PolicyEngine. We left out our own work, coursework, demos and personal scripts, and we say where our staff took part. Being listed doesn’t mean someone endorses us, and a check doesn’t mean the two sets of figures matched.</p></header>\n<div class=\"w\"><section class=\"names\"><h2>They ran our model or built on it <span>10</span></h2><ul><li><b>BENEFITS project</b><p>Ran PolicyEngine UK on Family Resources Survey data for a tool that values social services.</p><p class=\"note\"><a href=\"https://github.com/ucesnsa/benefits-d2.2-microsimulation-model/blob/b1e604ebe683dde7445e8a091e746f5cb2f72a8e/uk/docs/TECHNICAL_REPORT.md\">GitHub repository ucesnsa/benefits-d2.2-microsimulation-model</a>, 12 September 2026</p></li><li><b>Chaitanya Kumar</b><p>Ran PolicyEngine on UK survey data to try to replicate two published studies.</p><p class=\"note\"><a href=\"https://chaitanyakumark.substack.com/p/what-are-think-tanks-for-anyway\">chaitanya’s Substack</a>, 7 October 2026</p></li><li><b>Empatiq Limited</b><p>Ran PolicyEngine UK for six example households to compare rules with and without the Autumn Budget 2026.</p><p class=\"note\"><a href=\"https://ledgergov.uk/budget/household/autumn-budget-2026\">LedgerGov.UK</a>, 6 November 2026</p></li><li><b>Kevin Mitchell</b><p>Modelled nine proposed changes to UK welfare policy with PolicyEngine UK and survey data.</p><p class=\"note\"><a href=\"https://zenodo.org/records/24449497\">Zenodo</a>, 22 November 2026</p></li><li><b>Mithil Nagabathula</b><p>Used PolicyEngine UK in a study of how well software tests check tax and payroll calculations, published alongside work on UK payroll calculation shortcuts.</p><p class=\"note\"><a href=\"https://github.com/mithil2k2000-tech/payroll-shortcuts/blob/39145790f8cbca278fc0f47051d9260c52fd51cb/README.md\">GitHub repository mithil2k2000-tech/payroll-shortcuts</a>, 23 November 2026</p></li><li><b>No 10 data science team (10DS)</b><p>Adapted PolicyEngine&#x27;s open-source UK model and ran it to estimate policy effects; the team labels the results experimental. A PolicyEngine staff member wrote the article.</p><p class=\"note\">Informing Policy using Micro-Simulations, Number 10 Data Science, 5 January 2026</p></li><li><b>Tax Policy Associates</b><p>Checked its cost estimate for a proposed employer National Insurance relief by running PolicyEngine UK.</p><p class=\"note\"><a href=\"https://taxpolicy.org.uk/2026/09/10/universities-uk-national-insurance-proposal/\">Tax Policy Associates</a>, 10 September 2026</p></li><li><b>Verdant</b><p>Modelled the household effects of a set of proposed welfare changes with PolicyEngine UK.</p><p class=\"note\"><a href=\"https://www.verdantthinking.org/blogs/badenochs-welfare-plan-would-push-18-million-people-into-poverty-including-850000-children\">Verdant</a>, 11 November 2026</p></li><li><b>What&#x27;s It To Me?</b><p>Used PolicyEngine UK to calculate taxes and benefits for different kinds of household on its UK voter information site.</p><p class=\"note\"><a href=\"https://whatsittome.org/ballot/parl.holborn-and-st-pancras.by.2026-10-08\">What’s It To Me?</a>, 2026</p></li><li><b>WPI Economics</b><p>Projected severe hardship in the UK, and modelled policy options, with PolicyEngine UK for Trussell.</p><p class=\"note\"><a href=\"https://cms.trussell.org.uk/sites/default/files/2026-10/severe_hardship_update_2026.pdf\">WPI Economics, on Trussell’s site</a>, October 2026</p></li></ul></section><section class=\"names\"><h2>They checked their own figures or model against ours <span>6</span></h2><ul><li><b>Lexifina</b><p>Compared its computer-checkable models of UK tax law with PolicyEngine UK on generated example households.</p><p class=\"note\"><a href=\"https://github.com/lexifina/tax-calculator-benchmarks/blob/775bb402179680a8dcdce99a6f43fbc94a59e99e/README.md\">GitHub repository lexifina/tax-calculator-benchmarks</a>, 4 December 2026</p></li><li><b>Logical Contracts</b><p>Translated PolicyEngine UK&#x27;s code for Child Benefit and Universal Credit into Logical English, its rule-writing language, and compared the results with PolicyEngine UK&#x27;s own.</p><p class=\"note\"><a href=\"https://github.com/LogicalContractsOrg/LogicalEnglish2/blob/50c1e06956dc70723b96527d4480f14af7985c7f/migration/openfisca/README.md\">GitHub repository LogicalContractsOrg/LogicalEnglish2</a>, 13 December 2026</p></li><li><b>MBridge Technologies Limited</b><p>Used PolicyEngine UK figures to check its income tax, National Insurance, student loan and dividend tax calculators.</p><p class=\"note\"><a href=\"https://reckonly.co.uk/methodology\">Reckonly</a>, 24 October 2026</p></li><li><b>Natasha Brooks and Justin van de Ven</b><p>Compared estimates of 2026 Budget measures from UKMOD, a UK tax and benefit model, with PolicyEngine&#x27;s estimates and with official costings.</p><p class=\"note\"><a href=\"https://www.iser.essex.ac.uk/wp-content/uploads/files/working-papers/cempa/cempa13-26.pdf\">Institute for Social and Economic Research, University of Essex</a>, 11 November 2026</p></li><li><b>RMPF Consulting Ltd</b><p>Ran made-up cases through PolicyEngine UK each night to check the tax calculations in its retirement planner.</p><p class=\"note\"><a href=\"https://landfall.money/methodology\">Landfall</a>, November 2026</p></li><li><b>UK budget simulator</b><p>Compared the tax and benefit calculations in its budget simulator with PolicyEngine UK.</p><p class=\"note\"><a href=\"https://github.com/dharimarzouq/budget-simulator\">GitHub</a>, 30 October 2026</p></li></ul></section><section class=\"names\"><h2>They cited PolicyEngine or estimates made with it <span>23</span></h2><ul><li><b>ABC Money</b><p>Cited a PolicyEngine estimate of the change in a typical household’s energy spending in early 2027.</p><p class=\"note\"><a href=\"https://www.abcmoney.co.uk/2026/12/a-radiator-valve-could-be-the-simplest-way-to-dodge-the-january-price-shock/\">ABC Money</a>, 15 December 2026</p></li><li><b>Baroness Kramer</b><p>Cited research made with PolicyEngine, in a House of Lords debate, on how raising a £2,000 limit on National Insurance-free pension contributions through salary sacrifice would affect different income groups.</p><p class=\"note\"><a href=\"https://hansard.parliament.uk/Lords/2026-02-24/debates/A381F7D6-0A3C-48FD-8D9E-67751E25877A/details\">Hansard, UK Parliament</a>, 24 February 2026</p></li><li><b>The Calver Chronicle</b><p>Cited PolicyEngine estimates of how benefit changes proposed by the government-commissioned Milburn review would affect household incomes.</p><p class=\"note\"><a href=\"https://calverchronicle.co.uk/e/2026-12-02-morning?tab=uk\">The Calver Chronicle</a>, 2 December 2026</p></li><li><b>CapX</b><p>Cited a PolicyEngine estimate of the cost of a cap on bus fares.</p><p class=\"note\"><a href=\"https://capx.co/nationalisation-is-not-a-growth-strategy\">CapX</a>, 1 September 2026</p></li><li><b>Disabled People’s Human Rights Network</b><p>Cited a PolicyEngine estimate of the poverty effect of ending two disability-related benefits for young people.</p><p class=\"note\"><a href=\"https://www.amnesty.org.uk/get-involved/join-the-movement/join-a-group-or-network/disabled-peoples-hr-network/disabled-peoples-human-rights-network-blog/cutting-support-for-young-disabled-people-will-not-build-opportunity/\">Amnesty International UK</a>, 15 December 2026</p></li><li><b>Econostrum</b><p>Cited a PolicyEngine estimate of the poverty effect of ending Personal Independence Payment, as reported by The Independent.</p><p class=\"note\"><a href=\"https://en.econostrum.info/uk/pip-benefits-face-major-overhaul/\">econostrum.info</a>, 18 August 2026</p></li><li><b>Forseti Wealth Partners</b><p>Reported PolicyEngine estimates of a planned change to the State Pension triple lock.</p><p class=\"note\"><a href=\"https://forsetiwealthpartners.co.uk/news/triple-lock-pension-changes/\">Forseti Wealth Partners</a>, 16 December 2026</p></li><li><b>GB News</b><p>Cited PolicyEngine staff estimates of how replacing council tax with a land value levy would affect households by income.</p><p class=\"note\"><a href=\"https://www.gbnews.com/money/andy-burnham-property-tax-london\">GB News</a>, 23 June 2026</p></li><li><b>The Independent</b><p>Cited a PolicyEngine estimate of how many people would be in poverty if Personal Independence Payment ended altogether.</p><p class=\"note\"><a href=\"https://www.independent.co.uk/news/uk/home-news/reform-benefits-policy-pip-anger-b3034324.html\">The Independent</a>, 18 August 2026</p></li><li><b>Ledgery</b><p>Cited PolicyEngine’s worked example of a higher property income tax rate in a guide for hosts.</p><p class=\"note\"><a href=\"https://www.ledgery.co.uk/blog/airbnb-taxes-uk\">Ledgery</a>, 2 December 2026</p></li><li><b>London Property News</b><p>Cited PolicyEngine staff estimates of how replacing council tax with a land value levy would affect higher-income households.</p><p class=\"note\"><a href=\"https://londonlovesproperty.com/burnhams-1000-tax-shock-london-homeowners-face-land-levy-battle/\">London Property News</a>, 23 June 2026</p></li><li><b>The London Review</b><p>Cited PolicyEngine’s published estimates in a comparison of a household energy payment with a cut in VAT on electricity.</p><p class=\"note\"><a href=\"https://thelondonreview.org.uk/articles/2026-11-20-growth-for-whom-the-uk-budget-and-the-cost-of-living\">The London Review</a>, 20 November 2026</p></li><li><b>LonRes</b><p>Cited PolicyEngine&#x27;s estimate of one constituency&#x27;s share of the High Value Council Tax Surcharge, a planned yearly charge on homes in England worth £2 million or more.</p><p class=\"note\"><a href=\"https://lonres.com/public/mansion-tax-valuation-the-agents-guide-lonres/\">LonRes</a>, 27 August 2026</p></li><li><b>Money Meister</b><p>Cited PolicyEngine estimates by income group for replacing council tax with a land value tax.</p><p class=\"note\"><a href=\"https://www.moneymeister.co.uk/blog/andy-burnham-land-value-tax-uk\">Money Meister</a>, 10 July 2026</p></li><li><b>My Tax Accountant</b><p>Cited a PolicyEngine estimate of how many pensioners have incomes in the range where the Pension Tax Allowance is gradually withdrawn.</p><p class=\"note\"><a href=\"https://www.mytaxaccountant.co.uk/post/53-tax-trap-hidden-in-the-new-pension-tax-allowance\">My Tax Accountant</a>, 3 November 2026</p></li><li><b>New Economics Foundation</b><p>Published estimates made with PolicyEngine UK that compare an employer National Insurance exemption with a cut to Personal Independence Payment. PolicyEngine staff helped.</p><p class=\"note\"><a href=\"https://new-economicsf.files.svdcdn.com/production/files/The-good-work-effect-final.pdf\">New Economics Foundation</a>, July 2026</p></li><li><b>Peston (ITV)</b><p>Broadcast an analysis of student loan repayments that featured modelling from PolicyEngine.</p><p class=\"note\"><a href=\"https://x.com/itvpeston/status/2027372583616741864\">Peston on X</a>, 27 February 2026</p></li><li><b>Public Scope</b><p>Cited PolicyEngine estimates of household energy spending under a forecast price cap.</p><p class=\"note\"><a href=\"https://publicscope.uk/money/january-energy-price-cap-forecast-to-rise-26percent-to-pound2166/\">Public Scope</a>, 24 November 2026</p></li><li><b>The Spectator</b><p>Cited PolicyEngine figures on TV licence ownership by household income in a comment piece on a proposed charge to fund the BBC.</p><p class=\"note\"><a href=\"https://spectator.com/article/burnhams-bbc-tax-is-regressive/\">The Spectator</a>, 16 December 2026</p></li><li><b>The Standard</b><p>Cited PolicyEngine staff estimates of the effects of replacing council tax with a land value levy by income group.</p><p class=\"note\"><a href=\"https://www.standard.co.uk/news/politics/andy-burnham-tax-london-land-value-council-stamp-duty-b1286586.html\">The Standard</a>, 17 July 2026</p></li><li><b>The Sun</b><p>Cited PolicyEngine research on how a new pension tax allowance would affect who gets Pension Credit.</p><p class=\"note\"><a href=\"https://www.thesun.co.uk/money/41286491/pensioners-forced-pay-tv-licence-labour-taxes/\">The Sun</a>, 6 December 2026</p></li><li><b>The Telegraph</b><p>Reported that Reform UK cited PolicyEngine research on how a new pension tax allowance would affect who gets Pension Credit.</p><p class=\"note\"><a href=\"https://www.telegraph.co.uk/news/2026/12/05/labour-forcing-10000-pensioners-to-start-paying-licence-fee/\">The Telegraph</a>, 5 December 2026</p></li><li><b>Trussell</b><p>Published projections of severe hardship in the UK that WPI Economics made with PolicyEngine.</p><p class=\"note\"><a href=\"https://cms.trussell.org.uk/sites/default/files/2026-10/hunger_in_uk_briefing_2026.pdf\">Trussell</a>, 21 October 2026</p></li></ul></section></div><footer class=\"w\"><div class=\"foot\"><p><a href=\"https://policyengine.org/uk/2026-year-in-review\">See what you can now calculate</a></p></div></footer></main>"
+  }
+ }
+}

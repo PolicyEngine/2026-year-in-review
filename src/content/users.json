@@ -1,0 +1,907 @@
+{
+ "source": {
+  "users.csv": "d8114721f8e999a5c24c2d16a14e02c67b418225888ae201f61d5684400dbaa8",
+  "citers.csv": "f5b31991022750bd6ae62c2af6bc72179f871c98d6a1b3c2892a0a99ea7ace7b"
+ },
+ "us": {
+  "users": 67,
+  "citers": 18,
+  "checked": 29,
+  "groups": {
+   "ran": [
+    {
+     "name": "Amplifi",
+     "did": "Uses PolicyEngine for the eligibility screening calculations in its Benefit Navigator.",
+     "publisher": "Amplifi",
+     "date": "2026",
+     "url": "https://www.amplifi.org/about-benefit-navigator"
+    },
+    {
+     "name": "Back Road Creative",
+     "did": "Built a year-end tax and retirement planner that computes taxes with PolicyEngine US.",
+     "publisher": "GitHub",
+     "date": "October 15, 2026",
+     "url": "https://github.com/Back-Road-Creative/yearend-planner"
+    },
+    {
+     "name": "Ben Unger",
+     "did": "Used PolicyEngine US to calculate state income tax for 19 states in the BenchmarkUSA tax calculator, and compared the site's own calculations with the model.",
+     "publisher": "BenchmarkUSA",
+     "date": "December 2026",
+     "url": "https://benchmarkusa.org/methodology"
+    },
+    {
+     "name": "Brookings Institution",
+     "did": "Estimated the cost, distribution and poverty effects of two family tax credit proposals with PolicyEngine.",
+     "publisher": "Brookings Institution",
+     "date": "July 2026",
+     "url": "https://www.brookings.edu/wp-content/uploads/2026/06/Supporting_children_and_incentivizing_employment_July2026.pdf"
+    },
+    {
+     "name": "Common Sense Institute",
+     "did": "Calculated 2025 state and federal income taxes for a model household with PolicyEngine for an affordability report.",
+     "publisher": "Common Sense Institute",
+     "date": "March 17, 2026",
+     "url": "https://commonsenseinstituteus.org/research/the-inflation-hangover-how-the-post-pandemic-price-surge-reshaped-affordability-in-america-copy/"
+    },
+    {
+     "name": "compare salary",
+     "did": "Built a public salary comparison tool on tax tables generated with PolicyEngine US.",
+     "publisher": "GitHub repository Sfeng666/compare-salary",
+     "date": "October 16, 2026",
+     "url": "https://github.com/Sfeng666/compare-salary/blob/e2b9bf4901c25b931e625005ccbbfb6494116bd4/README.md"
+    },
+    {
+     "name": "DecisionIntake",
+     "did": "Ran PolicyEngine-US on households to train a benefits screener that chooses which question to ask next.",
+     "publisher": "DecisionIntake",
+     "date": "2026",
+     "url": "https://decision-intake.vercel.app"
+    },
+    {
+     "name": "Economic Innovation Group",
+     "did": "Estimated federal tax liabilities with and without retirement contributions using PolicyEngine-US.",
+     "publisher": "Economic Innovation Group",
+     "date": "September 18, 2026",
+     "url": "https://eig.org/retirement-fast-facts/"
+    },
+    {
+     "name": "Economic Voting Engine",
+     "did": "Ran PolicyEngine US to estimate what tax and benefit policies would be worth to example households, and published the results in an online tool.",
+     "publisher": "GitHub",
+     "date": "August 27, 2026",
+     "url": "https://github.com/buntui/Vote-With-Your-Wallet"
+    },
+    {
+     "name": "FGA Action",
+     "did": "Modeled the revenue effects of a Vermont tax bill draft with the PolicyEngine-US package for legislative testimony.",
+     "publisher": "Vermont General Assembly",
+     "date": "April 2026",
+     "url": "https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Ways%20and%20Means/Bills/DR%2026-0804/W~Public%20Comment~FGA%20Action%20response%20to%2026-0804~4-21-2026.pdf"
+    },
+    {
+     "name": "Fiscal Consequences of AI Automation",
+     "did": "Ran PolicyEngine-US to calculate benefits and tax credits in a model of how job losses from AI would affect public budgets.",
+     "publisher": "GitHub",
+     "date": "September 9, 2026",
+     "url": "https://github.com/AlexWszolek/AI-Automation-Fiscal-Simulator"
+    },
+    {
+     "name": "HotGap",
+     "did": "Built a public tool that uses PolicyEngine US to compute taxes and benefits as a household's pay rises.",
+     "publisher": "GitHub repository mikewolfd/hotgap",
+     "date": "November 18, 2026",
+     "url": "https://github.com/mikewolfd/hotgap/blob/61d1818fa9accaa48a2547bf532765db5b338fa8/README.md"
+    },
+    {
+     "name": "Invaro",
+     "did": "Ran PolicyEngine US on the test scenarios for its tax engine.",
+     "publisher": "Invaro (GitHub)",
+     "date": "July 23, 2026",
+     "url": "https://github.com/Invaro/opentax-engine/blob/af4a2a1ec7e348d0f30d57ccee91eb58353d4b98/harness/results-policyengine.json"
+    },
+    {
+     "name": "Jak Potvin",
+     "did": "Ran PolicyEngine US to compute the answer keys for a benchmark that tests whether AI models notice missing facts in benefits questions.",
+     "publisher": "GitHub",
+     "date": "October 2026",
+     "url": "https://github.com/JakPot42/redtape"
+    },
+    {
+     "name": "Joint Economic Committee Republicans",
+     "did": "Ran PolicyEngine US to estimate tax liability and SNAP amounts for a calculator of the federal fiscal effects of immigration.",
+     "publisher": "U.S. Congress Joint Economic Committee",
+     "date": "March 17, 2026",
+     "url": "https://www.jec.senate.gov/public/index.cfm/republicans/2026/3/immigration-fiscal-impact-calculator"
+    },
+    {
+     "name": "Living Wage for Us",
+     "did": "Used PolicyEngine's version of TAXSIM, the National Bureau of Economic Research's tax model, to calculate federal and state taxes in its US living wage estimates.",
+     "publisher": "Living Wage for Us",
+     "date": "November 6, 2026",
+     "url": "https://livingwageforus.org/wp-content/uploads/2026/11/LW4US_Living-Wage-Estimate-Methodology-Technical-Documentation_1.0.0-1.pdf"
+    },
+    {
+     "name": "Make Games Initiative",
+     "did": "Built a test of AI agents' household tax planning that uses PolicyEngine US and Tax-Calculator to score their plans.",
+     "publisher": "GitHub repository Make-Games-Initiative/leverbench",
+     "date": "December 1, 2026",
+     "url": "https://github.com/Make-Games-Initiative/leverbench/blob/f0a55e0ae4ac19ad6abcfd428824f6b094e86ff2/README.md"
+    },
+    {
+     "name": "Matthew Unrath",
+     "did": "Used PolicyEngine's tax and benefit rules, with linked survey and administrative data, to measure how much of each extra dollar of earnings families lose to higher taxes and lower benefits.",
+     "publisher": "Institute for Research on Poverty, University of Wisconsin-Madison",
+     "date": "October 28, 2026",
+     "url": "https://www.irp.wisc.edu/wp/wp-content/uploads/2026/10/W140-2026-Benefit-Cliffs-Slides-Combined-10292026.pdf"
+    },
+    {
+     "name": "Matthew Yglesias",
+     "did": "Used PolicyEngine with Claude to estimate how US federal tax revenue would change under Sweden's income distribution.",
+     "publisher": "Matthew Yglesias, on X",
+     "date": "December 18, 2026",
+     "url": "https://x.com/mattyglesias/status/2133995422720926130"
+    },
+    {
+     "name": "Max Gravenstein",
+     "did": "Ran PolicyEngine US on household survey data to test a flat tax and basic income design.",
+     "publisher": "GitHub repository maxgravenstein/Policyplayground",
+     "date": "December 12, 2026",
+     "url": "https://github.com/maxgravenstein/Policyplayground/blob/48fa2e25d08113e3efc5cd2c47e7931b8dd5ae52/README.md"
+    },
+    {
+     "name": "Mike Konczal",
+     "did": "Ran PolicyEngine US to compute taxes and eligibility for Medicaid, the Children's Health Insurance Program and premium tax credits in the starting data for PROMPT, a model of US health insurance coverage.",
+     "publisher": "GitHub repository mtkonczal/prompt-health",
+     "date": "December 6, 2026",
+     "url": "https://github.com/mtkonczal/prompt-health/blob/1de6e1dec0751373fa1991c88b89068953798fb3/base_file/policyengine/run_pe.py"
+    },
+    {
+     "name": "Niskanen Center",
+     "did": "Worked with PolicyEngine to design a Rhode Island Child Tax Credit calculator and simulated the governor's plan with it.",
+     "publisher": "Niskanen Center",
+     "date": "January 13, 2026",
+     "url": "https://www.niskanencenter.org/rhode-island-child-tax-credit-would-be-bold-simple-and-fiscally-responsible/",
+     "staff": "PolicyEngine staff helped."
+    },
+    {
+     "name": "Niti Labs LLC",
+     "did": "Built TaxVant, a public tax planning tool, on PolicyEngine US.",
+     "publisher": "Niti Labs LLC",
+     "date": "2026",
+     "url": "https://taxvant.com/"
+    },
+    {
+     "name": "Philipp Gandolfi",
+     "did": "Used PolicyEngine US to compute the gross income two example households would need in each of three states to match the 2025 US median household income after taxes.",
+     "publisher": "GitHub repository philipp-gandolfi/after-tax-76060",
+     "date": "December 6, 2026",
+     "url": "https://github.com/philipp-gandolfi/after-tax-76060/blob/41c1336723fc9a36769f16c971897fd3e920fb24/README.md"
+    },
+    {
+     "name": "Prenatal-to-3 Policy Impact Center",
+     "did": "Used PolicyEngine to calculate federal and state income taxes, tax credits and payroll taxes in its 2026 Policy Impact Calculator.",
+     "publisher": "Prenatal-to-3 Policy Impact Center",
+     "date": "September 15, 2026",
+     "url": "https://pn3policy.org/wp-content/uploads/2026/08/PN3PIC_MethodsSources_PolicyImpactCalculator_2026.pdf"
+    },
+    {
+     "name": "Progress and Poverty Institute",
+     "did": "Modeled three property tax relief options for Maine in PolicyEngine for a state legislative task force.",
+     "publisher": "Maine Legislature",
+     "date": "June 5, 2026",
+     "url": "https://legislature.maine.gov/doc/12515"
+    },
+    {
+     "name": "Quala",
+     "did": "Built free retirement and tax calculators whose federal and state tax simulation runs on PolicyEngine US.",
+     "publisher": "GitHub repository sumanbhattacharya79-art/getquala-public",
+     "date": "June 1, 2026",
+     "url": "https://github.com/sumanbhattacharya79-art/getquala-public/blob/d796b71d8a40a454034ea5791abbfe4cb37b80ff/README.md"
+    },
+    {
+     "name": "Richard W. Evans",
+     "did": "Ran PolicyEngine US to compute North Carolina income tax for example filers under current law and a reform, for an article on the state's tax triggers.",
+     "publisher": "GitHub repository OpenSourceEcon/NC-TaxTriggers",
+     "date": "May 8, 2026",
+     "url": "https://github.com/OpenSourceEcon/NC-TaxTriggers/blob/b022a4878808de1b041eda71c8fb09262a14df45/NC_TaxTriggers.ipynb"
+    },
+    {
+     "name": "Sane Wu",
+     "did": "Used PolicyEngine US's state income tax rules to estimate tax rates on entry-level wages for a paper on how the timing of visa fees affects international graduates.",
+     "publisher": "GitHub repository sane-wu-berkeley/opt-talent-research",
+     "date": "December 11, 2026",
+     "url": "https://github.com/sane-wu-berkeley/opt-talent-research/blob/7bd921e0a76c7d2e6d36e6cae71e92f563dd0415/paper/main.pdf"
+    },
+    {
+     "name": "Shirshak Jung Thapa",
+     "did": "Ran made-up workers through PolicyEngine-US and four other calculators and compared the results with the Social Security Administration's calculator.",
+     "publisher": "Zenodo",
+     "date": "November 19, 2026",
+     "url": "https://zenodo.org/records/24376858/files/How_Accurate_Are_Open-Source_Social_Security_Calculators.pdf?download=1"
+    },
+    {
+     "name": "State and local tax burden map",
+     "did": "Used PolicyEngine US to calculate state income tax for one example family in every state, and local income tax only in New York, Maryland, Indiana and Delaware.",
+     "publisher": "State and local tax burden map",
+     "date": "November 18, 2026",
+     "url": "https://bsamos42.github.io/tax-burden-map/"
+    },
+    {
+     "name": "StateMove",
+     "did": "Used PolicyEngine US to calculate state income tax in its Utah paycheck calculator.",
+     "publisher": "StateMove",
+     "date": "November 15, 2026",
+     "url": "https://state-move.com/take-home-pay/utah"
+    },
+    {
+     "name": "U.S. Bureau of Economic Analysis",
+     "did": "Ran PolicyEngine to estimate tax liabilities for 2021 and later years in its national statistics on the distribution of personal income.",
+     "publisher": "U.S. Bureau of Economic Analysis",
+     "date": "June 16, 2026",
+     "url": "https://apps.bea.gov/data/special-topics/distribution-of-personal-income/national/technical-document.pdf"
+    },
+    {
+     "name": "University of Hawaiʻi Economic Research Organization (UHERO)",
+     "did": "Used PolicyEngine US as the base for the household tax and benefit calculations in its review of Hawaiʻi's tax system.",
+     "publisher": "Hawaiʻi Department of Taxation website, for the Tax Review Commission",
+     "date": "November 21, 2026",
+     "url": "https://files.hawaii.gov/tax/stats/trc/docs2025/2026-11-24-UHERO-Final-Report-2026-11-21.pdf"
+    },
+    {
+     "name": "Where-to-Live Explorer",
+     "did": "Built a public calculator that uses PolicyEngine US to compute take-home pay across US metro areas.",
+     "publisher": "Where-to-Live Explorer",
+     "date": "December 19, 2026",
+     "url": "https://wheretolivecalc.com/"
+    },
+    {
+     "name": "Xamit Kadirbekov and Daniyal Kadirbekov",
+     "did": "Checked how PolicyEngine-US calculates the 2025 deductions for tips and overtime pay against the IRS form, using made-up households.",
+     "publisher": "Zenodo",
+     "date": "October 24, 2026",
+     "url": "https://zenodo.org/records/23618606"
+    }
+   ],
+   "inputs": [
+    {
+     "name": "The Brookhaven Group, LLC",
+     "did": "Built an IRA and Roth projection calculator that takes its federal tax rules from PolicyEngine US.",
+     "publisher": "GitHub repository TheBrookhavenGroup/ira",
+     "date": "December 8, 2026",
+     "url": "https://github.com/TheBrookhavenGroup/ira/blob/00508ae14c69feb395b06c73aa7fae27f7137dce/README.md"
+    },
+    {
+     "name": "firenum LLC",
+     "did": "Used federal and state tax figures from PolicyEngine-US in its retirement planner and checked the planner's tax results against the model.",
+     "publisher": "firenum",
+     "date": "November 10, 2026",
+     "url": "https://firenum.com/guides/progress-tracker-calculations"
+    }
+   ],
+   "checked": [
+    {
+     "name": "Agentman",
+     "did": "Compared its federal tax return calculations with PolicyEngine-US for made-up households.",
+     "publisher": "Agentman (GitHub)",
+     "date": "December 6, 2026",
+     "url": "https://github.com/Agentman-ai/taxman/blob/cdb4d36e15e9ee0f17ba0517afc8935a006bcdb9/evals/2025/results/scorecard-2025.md"
+    },
+    {
+     "name": "Bhav Jain",
+     "did": "Checked a model of benefit cliffs (points where earning more leaves a household worse off) in Texas and Pennsylvania against PolicyEngine-US.",
+     "publisher": "Zenodo",
+     "date": "December 8, 2026",
+     "url": "https://zenodo.org/records/24989062/files/benefit-cliff-atlas.pdf?download=1"
+    },
+    {
+     "name": "IGNITECORE PTE. LTD.",
+     "did": "Took the state income tax figures in its calculators from PolicyEngine US and checked its state income tax results against the model.",
+     "publisher": "CostByState",
+     "date": "July 8, 2026",
+     "url": "https://costbystate.com/methodology/"
+    },
+    {
+     "name": "Jiayi Weng",
+     "did": "Compared a model of federal and California tax, written in the Lean proof language, with PolicyEngine US.",
+     "publisher": "GitHub repository Trinkle23897/lean-us-ca-tax",
+     "date": "December 2, 2026",
+     "url": "https://github.com/Trinkle23897/lean-us-ca-tax/blob/2deaa69c15e443dd40f293a7344936e882698dd0/CROSS_VALIDATION.md"
+    },
+    {
+     "name": "Lexifina",
+     "did": "Compared its computer-checkable model of the US federal income tax with PolicyEngine US on sample households.",
+     "publisher": "Lexifina",
+     "date": "November 10, 2026",
+     "url": "https://lexifina.com/blog/formalizing-the-us-tax-code"
+    },
+    {
+     "name": "Logical Contracts",
+     "did": "Translated PolicyEngine US's code for SNAP, the Child Tax Credit and the Earned Income Tax Credit into Logical English, its rule-writing language, and compared the results with PolicyEngine US's own.",
+     "publisher": "GitHub repository LogicalContractsOrg/LogicalEnglish2",
+     "date": "December 13, 2026",
+     "url": "https://github.com/LogicalContractsOrg/LogicalEnglish2/blob/50c1e06956dc70723b96527d4480f14af7985c7f/migration/openfisca/README.md"
+    },
+    {
+     "name": "Luke Newton",
+     "did": "Checked the federal and state tax results of the Retirement Scenario Explorer against PolicyEngine-US through its public API.",
+     "publisher": "Zenodo",
+     "date": "November 7, 2026",
+     "url": "https://zenodo.org/records/24060762/files/tax-benchmark-2026-11-07.pdf"
+    },
+    {
+     "name": "M. Usman trading as SalaryHome",
+     "did": "Ran randomly generated households through PolicyEngine-US to check the federal tax calculations in its paycheck calculators.",
+     "publisher": "SalaryHome",
+     "date": "October 26, 2026",
+     "url": "https://www.salaryhome.com/how-we-test/"
+    },
+    {
+     "name": "Miko LLC",
+     "did": "Checked its take-home pay calculator and state tax rates and rules against PolicyEngine-US.",
+     "publisher": "PayByTown",
+     "date": "October 2026",
+     "url": "https://paybytown.com/methodology/"
+    },
+    {
+     "name": "Mugeon Kim",
+     "did": "Checked the federal tax calculations in a study of Roth conversion schedules against PolicyEngine US.",
+     "publisher": "GitHub repository Sselrats/lumpy-roth",
+     "date": "July 6, 2026",
+     "url": "https://github.com/Sselrats/lumpy-roth/blob/924ee5bde862b2db44f964645c418d89af643817/README.md"
+    },
+    {
+     "name": "Mycelium",
+     "did": "Compared its benefit eligibility rules with PolicyEngine US on made-up households.",
+     "publisher": "GitHub repository mitchellhoward-netizen/Axolotl",
+     "date": "October 7, 2026",
+     "url": "https://github.com/mitchellhoward-netizen/Axolotl/blob/af1485b1a26ea976d4c5f437f5f0bfeab3c7b0c4/archive/crosscheck/README.md"
+    },
+    {
+     "name": "Offer Calc",
+     "did": "Checked the tax calculations in its job offer calculator against PolicyEngine US.",
+     "publisher": "GitHub repository owencchapman24/offer-calc",
+     "date": "December 11, 2026",
+     "url": "https://github.com/owencchapman24/offer-calc/blob/337c1f3bc90f8158cc689093520d1b4fe8c388e1/README.md"
+    },
+    {
+     "name": "PayGuess",
+     "did": "Checked its paycheck tax calculator against PolicyEngine-US.",
+     "publisher": "PayGuess",
+     "date": "November 2, 2026",
+     "url": "https://payguess.com/changelog"
+    },
+    {
+     "name": "Peyton Thalman",
+     "did": "Checked the tax answers in PlannerBench, a benchmark of AI models on retirement planning math, against PolicyEngine US.",
+     "publisher": "GitHub repository peyton-thalman/plannerbench",
+     "date": "October 20, 2026",
+     "url": "https://github.com/peyton-thalman/plannerbench/blob/d693b9a4aaa93ce21fa7de5b0b1d64c84720c2b6/README.md"
+    },
+    {
+     "name": "PVV Media Technologies",
+     "did": "Compared its benefits calculator with PolicyEngine US for 55 example households in 11 states.",
+     "publisher": "BenefitsCalculator.app",
+     "date": "November 4, 2026",
+     "url": "https://benefitscalculator.app/how-it-works/"
+    },
+    {
+     "name": "Quentin.Code",
+     "did": "Compared its take-home pay calculations with PolicyEngine-US for 15 areas in five states.",
+     "publisher": "Paycheck Engine",
+     "date": "November 22, 2026",
+     "url": "https://paycheck-engine.quentin.software/methodology/"
+    },
+    {
+     "name": "Retirement Figures",
+     "did": "Checks its retirement planner's federal tax and health insurance subsidy results against PolicyEngine US.",
+     "publisher": "Retirement Figures",
+     "date": "2026",
+     "url": "https://retirementfigures.com/tax-accuracy/"
+    },
+    {
+     "name": "Satya Iluri",
+     "did": "Compared the tax models in a set of financial planning calculators with PolicyEngine-US.",
+     "publisher": "Zenodo",
+     "date": "August 2026",
+     "url": "https://zenodo.org/records/22132070/files/concordance.pdf?download=1"
+    },
+    {
+     "name": "StatesCostOfLiving",
+     "did": "Checked its state income tax calculations against PolicyEngine-US.",
+     "publisher": "StatesCostOfLiving",
+     "date": "December 2026",
+     "url": "https://statescostofliving.com/methodology/"
+    },
+    {
+     "name": "Tax Calculator (mbarany/tax-calculator)",
+     "did": "Checked its New Jersey and New York tax calculator against PolicyEngine US and other calculators.",
+     "publisher": "GitHub repository mbarany/tax-calculator",
+     "date": "December 10, 2026",
+     "url": "https://github.com/mbarany/tax-calculator/blob/61fb06f904386bcac4b29edeefdb276124349233/tests/oracles/results.md"
+    },
+    {
+     "name": "Tax-Calculator",
+     "did": "Compared Tax-Calculator's federal tax results with PolicyEngine US through the PolicyEngine TAXSIM tool.",
+     "publisher": "GitHub repository PSLmodels/Tax-Calculator",
+     "date": "November 13, 2026",
+     "url": "https://github.com/PSLmodels/Tax-Calculator/blob/2361a7c7f1f1021fa334a104b43f6c8ebb6ce0e5/taxcalc/validation/pe_taxsim/README.md"
+    },
+    {
+     "name": "taxsim-py",
+     "did": "Compared its federal and state tax calculations with PolicyEngine-US.",
+     "publisher": "taxsim-py",
+     "date": "October 2026",
+     "url": "https://jrothbaum.github.io/taxsim_py/policyengine_recent_state_comparison/"
+    },
+    {
+     "name": "TaxWren",
+     "did": "Ran a script that compares its state income tax rates, brackets and standard deductions with PolicyEngine US.",
+     "publisher": "TaxWren",
+     "date": "October 15, 2026",
+     "url": "https://taxwren.com/how-we-test"
+    },
+    {
+     "name": "USA Calculators",
+     "did": "Compared its federal income tax results for sample households with PolicyEngine before each release.",
+     "publisher": "USA Calculators",
+     "date": "December 20, 2026",
+     "url": "https://usa-calculators.com/editorial-policy/"
+    },
+    {
+     "name": "UsTaxes",
+     "did": "Compared UsTaxes' 2025 federal calculations with PolicyEngine US and Tax-Calculator.",
+     "publisher": "GitHub repository ustaxes/UsTaxes",
+     "date": "December 12, 2026",
+     "url": "https://github.com/ustaxes/UsTaxes/blob/027dbbe1c61828007049a4b6e71cc5a812ef8122/oracle/README.md"
+    },
+    {
+     "name": "Verity",
+     "did": "Compared its model of one married couple's six-year US tax plan, written in the Lean proof language, with PolicyEngine US and Tax-Calculator.",
+     "publisher": "GitHub repository lfglabs-dev/lean-tax",
+     "date": "December 20, 2026",
+     "url": "https://github.com/lfglabs-dev/lean-tax/blob/8d243ef416a8fb43b4d3154d82254ea0ed7da498/README.md"
+    },
+    {
+     "name": "Where to Live and Work",
+     "did": "Compared its state, federal and local tax calculations with PolicyEngine US for 4,180 cases.",
+     "publisher": "GitHub",
+     "date": "December 16, 2026",
+     "url": "https://github.com/hrishikeshkochale/Where-to-Live-and-Work"
+    },
+    {
+     "name": "Zachary Parolin, Selçuk Bedük and Philipp Spengler",
+     "did": "Checked the state and federal tax rules in their own US safety net simulation against PolicyEngine-US.",
+     "publisher": "INET Oxford",
+     "date": "December 11, 2026",
+     "url": "https://oms-inet.files.svdcdn.com/production/files/Social_Protection_In_The_Age_Of_AI_How_Prepared_Is_The_American_Welfare_State_WP_Dec_26.pdf?dm=1796997282"
+    },
+    {
+     "name": "Ziya Yetiş",
+     "did": "Checked 2026 tax, retirement savings, Social Security and Medicare figures, and a few 2027 tax figures, used on the FinanceRateCalc site against PolicyEngine-US.",
+     "publisher": "FinanceRateCalc (GitHub)",
+     "date": "November 30, 2026",
+     "url": "https://github.com/financeratecalc/financeratecalc.github.io/blob/0bb7541bf3ee2c6500ba66b429baa98c3056578c/eval/cross-check-policyengine-2026-11-30.json"
+    }
+   ],
+   "cited": [
+    {
+     "name": "The American Prospect",
+     "did": "Reported PolicyEngine estimates of the distribution of two Senate tax proposals and the cost of one.",
+     "publisher": "The American Prospect",
+     "date": "March 16, 2026",
+     "url": "https://prospect.org/2026/03/16/democratic-presidential-contenders-new-idea-tax-cuts-van-hollen-booker/"
+    },
+    {
+     "name": "Committee for a Responsible Federal Budget",
+     "did": "Reported PolicyEngine estimates of options for taxing Social Security benefits; PolicyEngine staff ran the simulations.",
+     "publisher": "Committee for a Responsible Federal Budget",
+     "date": "July 30, 2026",
+     "url": "https://www.crfb.org/papers/new-approaches-social-security-benefit-taxation"
+    },
+    {
+     "name": "Congresswoman Kristen McDonald Rivet",
+     "did": "Reported PolicyEngine's estimates of how many families would pay less tax under an Earned Income Tax Credit bill, and how the tax cut would be spread across income levels, in a press release.",
+     "publisher": "Office of Congresswoman Kristen McDonald Rivet",
+     "date": "April 22, 2026",
+     "url": "https://mcdonaldrivet.house.gov/media/press-releases/icymi-congresswoman-mcdonald-rivet-introduces-game-changing-tax-cut-working"
+    },
+    {
+     "name": "Discover DougCo",
+     "did": "Reported PolicyEngine's estimates, by congressional district, of how Colorado Amendment 87, a 2026 ballot measure for a graduated state income tax, would change what households pay.",
+     "publisher": "Discover DougCo",
+     "date": "September 23, 2026",
+     "url": "https://www.discoverdougco.com/news/what-does-amendment-87-mean-for-douglas-county"
+    },
+    {
+     "name": "Economic Progress Institute",
+     "did": "Reported child poverty estimates from PolicyEngine for two Rhode Island Child Tax Credit proposals in testimony.",
+     "publisher": "Economic Progress Institute",
+     "date": "April 7, 2026",
+     "url": "https://nmd.nyc3.cdn.digitaloceanspaces.com/epi/documents/testimonies/EPI-HJR7127-S2823-CTC-Senate-Finance-Committee.pdf"
+    },
+    {
+     "name": "Elizabeth Lower-Basch",
+     "did": "Cited PolicyEngine-US as a source for the number of states that have raised cash benefits since 2022 under Temporary Assistance for Needy Families (TANF).",
+     "publisher": "CLASP",
+     "date": "August 2026",
+     "url": "https://www.clasp.org/wp-content/uploads/2026/08/working-paper-TANF30_August-2026.pdf"
+    },
+    {
+     "name": "Fernando Hoces de la Guardia",
+     "did": "Compared PolicyEngine's revenue estimates for California's Proposition 40, a 2026 ballot measure for a one-time tax on billionaires' wealth, with a reproduction of two other analyses.",
+     "publisher": "fhoces.github.io (the author's project site)",
+     "date": "October 19, 2026",
+     "url": "https://fhoces.github.io/opa-prop40/comparison/site/repro.html"
+    },
+    {
+     "name": "KATU",
+     "did": "Reported Oregon's tax burden and affordability rankings from a study whose 2025 tax estimates came from PolicyEngine.",
+     "publisher": "KATU",
+     "date": "March 23, 2026",
+     "url": "https://katu.com/news/local/oregon-ranks-fifth-least-affordable-state-as-essentials-cost-households-18300-more-report-institute-common-sense-oregon-portland-salem-affordability-pay-gains-housing-child-care-shelter-health-medical-debt-loans-money-consumer-economy-moving-pnw"
+    },
+    {
+     "name": "Orphe Divounguy",
+     "did": "Reported a PolicyEngine household example in an analysis of a proposed New York City tax plan.",
+     "publisher": "Orphe Divounguy",
+     "date": "December 14, 2026",
+     "url": "https://www.orphedivounguy.com/mamdanis-tax-plan-would-boost-nycs-budget-by-6-3-billion-but-at-an-economic-cost/"
+    },
+    {
+     "name": "Protect Our Healthcare Coalition",
+     "did": "Cited a PolicyEngine child poverty estimate in testimony on a Rhode Island bill to create a state Child Tax Credit.",
+     "publisher": "Rhode Island General Assembly (committee document)",
+     "date": "May 7, 2026",
+     "url": "https://www.rilegislature.gov/Special/comdoc/House%20Finance%202026/05-07-2026--H8338--Alexandra_Steinberg--FIN.pdf"
+    },
+    {
+     "name": "Rhode Island KIDS COUNT",
+     "did": "Cited PolicyEngine's estimates for a proposed state Child Tax Credit in testimony to a Rhode Island House committee.",
+     "publisher": "Rhode Island General Assembly (committee document)",
+     "date": "May 7, 2026",
+     "url": "https://www.rilegislature.gov/Special/comdoc/House%20Finance%202026/05-07-2026--H8338--Michaela_Carroll%28RI%20Kids%20Count%29--FIN.pdf"
+    },
+    {
+     "name": "Searchlight Institute",
+     "did": "Cited PolicyEngine's estimate of the revenue from charging federal unemployment tax on more of each worker's pay, in a report on unemployment insurance.",
+     "publisher": "Searchlight Institute",
+     "date": "October 8, 2026",
+     "url": "https://web.archive.org/web/20261008154132/https://www.searchlightinstitute.org/research/dignity-in-looking-for-work-enhancing-unemployment-insurance-benefits-the-jfk-way/"
+    },
+    {
+     "name": "Senator Cory Booker",
+     "did": "Included PolicyEngine's estimates for the senator's income tax bill in a press release that collects coverage of it.",
+     "publisher": "Office of Senator Cory Booker",
+     "date": "March 20, 2026",
+     "url": "https://www.booker.senate.gov/news/press/what-theyre-saying-booker-announces-keep-your-pay-act-to-provide-wallet-relief-and-put-more-money-in-your-pocket",
+     "staff": "PolicyEngine staff ran the numbers."
+    },
+    {
+     "name": "Sojourner House",
+     "did": "Cited a PolicyEngine child poverty estimate in testimony on a Rhode Island bill to create a state Child Tax Credit.",
+     "publisher": "Rhode Island General Assembly (committee document)",
+     "date": "May 7, 2026",
+     "url": "https://www.rilegislature.gov/Special/comdoc/House%20Finance%202026/05-07-2026--H8338--Jessica_Kiebler%28Sojourner%20House%29--FIN.pdf"
+    },
+    {
+     "name": "Thomson Reuters Tax & Accounting",
+     "did": "Reported PolicyEngine's estimates for an Earned Income Tax Credit bill in a news story.",
+     "publisher": "Thomson Reuters Tax & Accounting",
+     "date": "April 20, 2026",
+     "url": "https://tax.thomsonreuters.com/news/bill-seeks-earned-income-tax-credit-boost-per-child-for-working-parents/"
+    },
+    {
+     "name": "TodayWhy",
+     "did": "Reported a PolicyEngine revenue estimate for California's Proposition 40, a 2026 ballot measure for a one-time tax on billionaires' wealth, in an explainer.",
+     "publisher": "TodayWhy",
+     "date": "November 2, 2026",
+     "url": "https://todaywhy.com/prop-40-california/"
+    },
+    {
+     "name": "Urban-Brookings Tax Policy Center",
+     "did": "Cited PolicyEngine's estimate of how the individual income tax changes in the 2025 tax law (Public Law 119-21) would affect federal revenue.",
+     "publisher": "Brookings Institution",
+     "date": "March 23, 2026",
+     "url": "https://www.brookings.edu/wp-content/uploads/2026/03/OBBBA_Preliminary_Assessment_2026-03-23-1.pdf"
+    },
+    {
+     "name": "Washington Center for Equitable Growth",
+     "did": "Reported top income thresholds supplied by PolicyEngine staff in a table comparing tax models.",
+     "publisher": "Washington Center for Equitable Growth",
+     "date": "May 2026",
+     "url": "https://www.equitablegrowth.org/wp-content/uploads/2026/05/Defining-top-wealth-and-income-thresholds-for-U.S.-tax-policy-design-and-analysis.pdf"
+    }
+   ]
+  }
+ },
+ "uk": {
+  "users": 16,
+  "citers": 23,
+  "checked": 6,
+  "groups": {
+   "ran": [
+    {
+     "name": "BENEFITS project",
+     "did": "Ran PolicyEngine UK on Family Resources Survey data for a tool that values social services.",
+     "publisher": "GitHub repository ucesnsa/benefits-d2.2-microsimulation-model",
+     "date": "12 September 2026",
+     "url": "https://github.com/ucesnsa/benefits-d2.2-microsimulation-model/blob/b1e604ebe683dde7445e8a091e746f5cb2f72a8e/uk/docs/TECHNICAL_REPORT.md"
+    },
+    {
+     "name": "Chaitanya Kumar",
+     "did": "Ran PolicyEngine on UK survey data to try to replicate two published studies.",
+     "publisher": "chaitanya’s Substack",
+     "date": "7 October 2026",
+     "url": "https://chaitanyakumark.substack.com/p/what-are-think-tanks-for-anyway"
+    },
+    {
+     "name": "Empatiq Limited",
+     "did": "Ran PolicyEngine UK for six example households to compare rules with and without the Autumn Budget 2026.",
+     "publisher": "LedgerGov.UK",
+     "date": "6 November 2026",
+     "url": "https://ledgergov.uk/budget/household/autumn-budget-2026"
+    },
+    {
+     "name": "Kevin Mitchell",
+     "did": "Modelled nine proposed changes to UK welfare policy with PolicyEngine UK and survey data.",
+     "publisher": "Zenodo",
+     "date": "22 November 2026",
+     "url": "https://zenodo.org/records/24449497"
+    },
+    {
+     "name": "Mithil Nagabathula",
+     "did": "Used PolicyEngine UK in a study of how well software tests check tax and payroll calculations, published alongside work on UK payroll calculation shortcuts.",
+     "publisher": "GitHub repository mithil2k2000-tech/payroll-shortcuts",
+     "date": "23 November 2026",
+     "url": "https://github.com/mithil2k2000-tech/payroll-shortcuts/blob/39145790f8cbca278fc0f47051d9260c52fd51cb/README.md"
+    },
+    {
+     "name": "No 10 data science team (10DS)",
+     "did": "Adapted PolicyEngine's open-source UK model and ran it to estimate policy effects; the team labels the results experimental.",
+     "publisher": "Number 10 Data Science",
+     "date": "5 January 2026",
+     "title": "Informing Policy using Micro-Simulations",
+     "staff": "A PolicyEngine staff member wrote the article."
+    },
+    {
+     "name": "Tax Policy Associates",
+     "did": "Checked its cost estimate for a proposed employer National Insurance relief by running PolicyEngine UK.",
+     "publisher": "Tax Policy Associates",
+     "date": "10 September 2026",
+     "url": "https://taxpolicy.org.uk/2026/09/10/universities-uk-national-insurance-proposal/"
+    },
+    {
+     "name": "Verdant",
+     "did": "Modelled the household effects of a set of proposed welfare changes with PolicyEngine UK.",
+     "publisher": "Verdant",
+     "date": "11 November 2026",
+     "url": "https://www.verdantthinking.org/blogs/badenochs-welfare-plan-would-push-18-million-people-into-poverty-including-850000-children"
+    },
+    {
+     "name": "What's It To Me?",
+     "did": "Used PolicyEngine UK to calculate taxes and benefits for different kinds of household on its UK voter information site.",
+     "publisher": "What’s It To Me?",
+     "date": "2026",
+     "url": "https://whatsittome.org/ballot/parl.holborn-and-st-pancras.by.2026-10-08"
+    },
+    {
+     "name": "WPI Economics",
+     "did": "Projected severe hardship in the UK, and modelled policy options, with PolicyEngine UK for Trussell.",
+     "publisher": "WPI Economics, on Trussell’s site",
+     "date": "October 2026",
+     "url": "https://cms.trussell.org.uk/sites/default/files/2026-10/severe_hardship_update_2026.pdf"
+    }
+   ],
+   "inputs": [],
+   "checked": [
+    {
+     "name": "Lexifina",
+     "did": "Compared its computer-checkable models of UK tax law with PolicyEngine UK on generated example households.",
+     "publisher": "GitHub repository lexifina/tax-calculator-benchmarks",
+     "date": "4 December 2026",
+     "url": "https://github.com/lexifina/tax-calculator-benchmarks/blob/775bb402179680a8dcdce99a6f43fbc94a59e99e/README.md"
+    },
+    {
+     "name": "Logical Contracts",
+     "did": "Translated PolicyEngine UK's code for Child Benefit and Universal Credit into Logical English, its rule-writing language, and compared the results with PolicyEngine UK's own.",
+     "publisher": "GitHub repository LogicalContractsOrg/LogicalEnglish2",
+     "date": "13 December 2026",
+     "url": "https://github.com/LogicalContractsOrg/LogicalEnglish2/blob/50c1e06956dc70723b96527d4480f14af7985c7f/migration/openfisca/README.md"
+    },
+    {
+     "name": "MBridge Technologies Limited",
+     "did": "Used PolicyEngine UK figures to check its income tax, National Insurance, student loan and dividend tax calculators.",
+     "publisher": "Reckonly",
+     "date": "24 October 2026",
+     "url": "https://reckonly.co.uk/methodology"
+    },
+    {
+     "name": "Natasha Brooks and Justin van de Ven",
+     "did": "Compared estimates of 2026 Budget measures from UKMOD, a UK tax and benefit model, with PolicyEngine's estimates and with official costings.",
+     "publisher": "Institute for Social and Economic Research, University of Essex",
+     "date": "11 November 2026",
+     "url": "https://www.iser.essex.ac.uk/wp-content/uploads/files/working-papers/cempa/cempa13-26.pdf"
+    },
+    {
+     "name": "RMPF Consulting Ltd",
+     "did": "Ran made-up cases through PolicyEngine UK each night to check the tax calculations in its retirement planner.",
+     "publisher": "Landfall",
+     "date": "November 2026",
+     "url": "https://landfall.money/methodology"
+    },
+    {
+     "name": "UK budget simulator",
+     "did": "Compared the tax and benefit calculations in its budget simulator with PolicyEngine UK.",
+     "publisher": "GitHub",
+     "date": "30 October 2026",
+     "url": "https://github.com/dharimarzouq/budget-simulator"
+    }
+   ],
+   "cited": [
+    {
+     "name": "ABC Money",
+     "did": "Cited a PolicyEngine estimate of the change in a typical household’s energy spending in early 2027.",
+     "publisher": "ABC Money",
+     "date": "15 December 2026",
+     "url": "https://www.abcmoney.co.uk/2026/12/a-radiator-valve-could-be-the-simplest-way-to-dodge-the-january-price-shock/"
+    },
+    {
+     "name": "Baroness Kramer",
+     "did": "Cited research made with PolicyEngine, in a House of Lords debate, on how raising a £2,000 limit on National Insurance-free pension contributions through salary sacrifice would affect different income groups.",
+     "publisher": "Hansard, UK Parliament",
+     "date": "24 February 2026",
+     "url": "https://hansard.parliament.uk/Lords/2026-02-24/debates/A381F7D6-0A3C-48FD-8D9E-67751E25877A/details"
+    },
+    {
+     "name": "The Calver Chronicle",
+     "did": "Cited PolicyEngine estimates of how benefit changes proposed by the government-commissioned Milburn review would affect household incomes.",
+     "publisher": "The Calver Chronicle",
+     "date": "2 December 2026",
+     "url": "https://calverchronicle.co.uk/e/2026-12-02-morning?tab=uk"
+    },
+    {
+     "name": "CapX",
+     "did": "Cited a PolicyEngine estimate of the cost of a cap on bus fares.",
+     "publisher": "CapX",
+     "date": "1 September 2026",
+     "url": "https://capx.co/nationalisation-is-not-a-growth-strategy"
+    },
+    {
+     "name": "Disabled People’s Human Rights Network",
+     "did": "Cited a PolicyEngine estimate of the poverty effect of ending two disability-related benefits for young people.",
+     "publisher": "Amnesty International UK",
+     "date": "15 December 2026",
+     "url": "https://www.amnesty.org.uk/get-involved/join-the-movement/join-a-group-or-network/disabled-peoples-hr-network/disabled-peoples-human-rights-network-blog/cutting-support-for-young-disabled-people-will-not-build-opportunity/"
+    },
+    {
+     "name": "Econostrum",
+     "did": "Cited a PolicyEngine estimate of the poverty effect of ending Personal Independence Payment, as reported by The Independent.",
+     "publisher": "econostrum.info",
+     "date": "18 August 2026",
+     "url": "https://en.econostrum.info/uk/pip-benefits-face-major-overhaul/"
+    },
+    {
+     "name": "Forseti Wealth Partners",
+     "did": "Reported PolicyEngine estimates of a planned change to the State Pension triple lock.",
+     "publisher": "Forseti Wealth Partners",
+     "date": "16 December 2026",
+     "url": "https://forsetiwealthpartners.co.uk/news/triple-lock-pension-changes/"
+    },
+    {
+     "name": "GB News",
+     "did": "Cited PolicyEngine staff estimates of how replacing council tax with a land value levy would affect households by income.",
+     "publisher": "GB News",
+     "date": "23 June 2026",
+     "url": "https://www.gbnews.com/money/andy-burnham-property-tax-london"
+    },
+    {
+     "name": "The Independent",
+     "did": "Cited a PolicyEngine estimate of how many people would be in poverty if Personal Independence Payment ended altogether.",
+     "publisher": "The Independent",
+     "date": "18 August 2026",
+     "url": "https://www.independent.co.uk/news/uk/home-news/reform-benefits-policy-pip-anger-b3034324.html"
+    },
+    {
+     "name": "Ledgery",
+     "did": "Cited PolicyEngine’s worked example of a higher property income tax rate in a guide for hosts.",
+     "publisher": "Ledgery",
+     "date": "2 December 2026",
+     "url": "https://www.ledgery.co.uk/blog/airbnb-taxes-uk"
+    },
+    {
+     "name": "London Property News",
+     "did": "Cited PolicyEngine staff estimates of how replacing council tax with a land value levy would affect higher-income households.",
+     "publisher": "London Property News",
+     "date": "23 June 2026",
+     "url": "https://londonlovesproperty.com/burnhams-1000-tax-shock-london-homeowners-face-land-levy-battle/"
+    },
+    {
+     "name": "The London Review",
+     "did": "Cited PolicyEngine’s published estimates in a comparison of a household energy payment with a cut in VAT on electricity.",
+     "publisher": "The London Review",
+     "date": "20 November 2026",
+     "url": "https://thelondonreview.org.uk/articles/2026-11-20-growth-for-whom-the-uk-budget-and-the-cost-of-living"
+    },
+    {
+     "name": "LonRes",
+     "did": "Cited PolicyEngine's estimate of one constituency's share of the High Value Council Tax Surcharge, a planned yearly charge on homes in England worth £2 million or more.",
+     "publisher": "LonRes",
+     "date": "27 August 2026",
+     "url": "https://lonres.com/public/mansion-tax-valuation-the-agents-guide-lonres/"
+    },
+    {
+     "name": "Money Meister",
+     "did": "Cited PolicyEngine estimates by income group for replacing council tax with a land value tax.",
+     "publisher": "Money Meister",
+     "date": "10 July 2026",
+     "url": "https://www.moneymeister.co.uk/blog/andy-burnham-land-value-tax-uk"
+    },
+    {
+     "name": "My Tax Accountant",
+     "did": "Cited a PolicyEngine estimate of how many pensioners have incomes in the range where the Pension Tax Allowance is gradually withdrawn.",
+     "publisher": "My Tax Accountant",
+     "date": "3 November 2026",
+     "url": "https://www.mytaxaccountant.co.uk/post/53-tax-trap-hidden-in-the-new-pension-tax-allowance"
+    },
+    {
+     "name": "New Economics Foundation",
+     "did": "Published estimates made with PolicyEngine UK that compare an employer National Insurance exemption with a cut to Personal Independence Payment.",
+     "publisher": "New Economics Foundation",
+     "date": "July 2026",
+     "url": "https://new-economicsf.files.svdcdn.com/production/files/The-good-work-effect-final.pdf",
+     "staff": "PolicyEngine staff helped."
+    },
+    {
+     "name": "Peston (ITV)",
+     "did": "Broadcast an analysis of student loan repayments that featured modelling from PolicyEngine.",
+     "publisher": "Peston on X",
+     "date": "27 February 2026",
+     "url": "https://x.com/itvpeston/status/2027372583616741864"
+    },
+    {
+     "name": "Public Scope",
+     "did": "Cited PolicyEngine estimates of household energy spending under a forecast price cap.",
+     "publisher": "Public Scope",
+     "date": "24 November 2026",
+     "url": "https://publicscope.uk/money/january-energy-price-cap-forecast-to-rise-26percent-to-pound2166/"
+    },
+    {
+     "name": "The Spectator",
+     "did": "Cited PolicyEngine figures on TV licence ownership by household income in a comment piece on a proposed charge to fund the BBC.",
+     "publisher": "The Spectator",
+     "date": "16 December 2026",
+     "url": "https://spectator.com/article/burnhams-bbc-tax-is-regressive/"
+    },
+    {
+     "name": "The Standard",
+     "did": "Cited PolicyEngine staff estimates of the effects of replacing council tax with a land value levy by income group.",
+     "publisher": "The Standard",
+     "date": "17 July 2026",
+     "url": "https://www.standard.co.uk/news/politics/andy-burnham-tax-london-land-value-council-stamp-duty-b1286586.html"
+    },
+    {
+     "name": "The Sun",
+     "did": "Cited PolicyEngine research on how a new pension tax allowance would affect who gets Pension Credit.",
+     "publisher": "The Sun",
+     "date": "6 December 2026",
+     "url": "https://www.thesun.co.uk/money/41286491/pensioners-forced-pay-tv-licence-labour-taxes/"
+    },
+    {
+     "name": "The Telegraph",
+     "did": "Reported that Reform UK cited PolicyEngine research on how a new pension tax allowance would affect who gets Pension Credit.",
+     "publisher": "The Telegraph",
+     "date": "5 December 2026",
+     "url": "https://www.telegraph.co.uk/news/2026/12/05/labour-forcing-10000-pensioners-to-start-paying-licence-fee/"
+    },
+    {
+     "name": "Trussell",
+     "did": "Published projections of severe hardship in the UK that WPI Economics made with PolicyEngine.",
+     "publisher": "Trussell",
+     "date": "21 October 2026",
+     "url": "https://cms.trussell.org.uk/sites/default/files/2026-10/hunger_in_uk_briefing_2026.pdf"
+    }
+   ]
+  }
+ }
+}
