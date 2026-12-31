@@ -42,11 +42,10 @@ it('tells the story at the US address and links to the four other pages', () => 
   for (const f of ['film.mp4', 'film.jpg']) if (film) expect(existsSync(new URL(`../public/${f}`, import.meta.url))).toBe(true);
 });
 
-it('draws the four programs with the counts the state page gives', () => {
-  const drawn = [...pages.us.story.html.matchAll(/(\d+) to (\d+) of 51</g)].map((m) => [Number(m[1]), Number(m[2])]);
-  const p = Object.values(pages.us.data.places) as { rows: string[][]; has: boolean[] }[];
-  const count = (i: number) => [p.filter((x) => x.has[i] && x.rows[i][0] === 'In our model before 2026').length, p.filter((x) => x.has[i]).length];
-  expect(drawn).toEqual([count(0), count(1), count(3), count(2)]);
+it('lists the programs in our US model and marks the new ones', () => {
+  const { html } = pages.us.story;
+  const list = html.slice(html.indexOf('class="progs"'), html.indexOf('</ul>', html.indexOf('class="progs"')));
+  expect([list.match(/<li/g)!.length, list.match(/<li class="new"/g)!.length, list.match(/\(new in 2026\)/g)!.length]).toEqual([103, 47, 47]);
 });
 
 it('keeps the settled counts', () => {
